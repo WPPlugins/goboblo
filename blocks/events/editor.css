@@ -1,0 +1,5 @@
+/* Editor only: clicks on the preview select the block instead of following links. */
+.wp-block-goboblo-events a,
+.wp-block-goboblo-event a {
+	pointer-events: none;
+}

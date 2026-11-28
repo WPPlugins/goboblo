@@ -1,0 +1,26 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "goboblo/book-button",
+	"version": "0.1.1",
+	"title": "Goboblo book a table button",
+	"category": "goboblo",
+	"icon": "calendar-alt",
+	"description": "A button that opens your booking box. It says what your booking box says (book or request a table), and it is hidden when table booking is off.",
+	"keywords": [ "book", "booking", "reservation", "button", "goboblo" ],
+	"textdomain": "goboblo",
+	"attributes": {
+		"venue": { "type": "string", "default": "" },
+		"buttonText": { "type": "string", "default": "" },
+		"look": { "type": "string", "enum": [ "inherit", "goboblo" ], "default": "inherit" },
+		"accent": { "type": "string", "default": "" },
+		"radius": { "type": "string", "default": "" },
+		"lang": { "type": "string", "enum": [ "", "sv", "en", "no", "da", "de" ], "default": "" }
+	},
+	"supports": {
+		"align": [ "left", "center", "right" ],
+		"html": false
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css"
+}

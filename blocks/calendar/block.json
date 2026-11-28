@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "goboblo/calendar",
+	"version": "0.2.0",
+	"title": "Goboblo calendar",
+	"category": "goboblo",
+	"icon": "calendar-alt",
+	"description": "Your matches and events from Goboblo, day by day. Guests tap a day and see what is on, with a button to book. Updates by itself.",
+	"keywords": [ "calendar", "matches", "events", "sport", "goboblo" ],
+	"textdomain": "goboblo",
+	"attributes": {
+		"venue": { "type": "string", "default": "" },
+		"align": { "type": "string", "enum": [ "", "wide", "full" ], "default": "wide" },
+		"show": { "type": "string", "enum": [ "all", "matches", "events" ], "default": "all" },
+		"weeks": { "type": "string", "enum": [ "1", "2", "4" ], "default": "2" },
+		"onlyBookable": { "type": "boolean", "default": false },
+		"look": { "type": "string", "enum": [ "inherit", "goboblo" ], "default": "inherit" },
+		"league": { "type": "string", "default": "" },
+		"buttonText": { "type": "string", "default": "" },
+		"from": { "type": "string", "default": "" },
+		"to": { "type": "string", "default": "" },
+		"lang": { "type": "string", "enum": [ "", "sv", "en", "no", "da", "de" ], "default": "" },
+		"accent": { "type": "string", "default": "" },
+		"radius": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"html": false
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": [ "file:./index.css", "goboblo-matches", "goboblo-calendar" ]
+}

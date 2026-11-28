@@ -1,0 +1,82 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "goboblo/menu",
+  "version": "0.1.1",
+  "title": "Goboblo menu",
+  "category": "goboblo",
+  "icon": "food",
+  "description": "Your menu from Goboblo: dishes, drinks and prices, the same menu as at the table. Updates by itself.",
+  "keywords": [
+    "menu",
+    "food",
+    "drinks",
+    "meny",
+    "goboblo"
+  ],
+  "textdomain": "goboblo",
+  "attributes": {
+    "venue": {
+      "type": "string",
+      "default": ""
+    },
+    "show": {
+      "type": "string",
+      "enum": [
+        "all",
+        "food",
+        "drinks"
+      ],
+      "default": "all"
+    },
+    "limit": {
+      "type": "number",
+      "default": 0
+    },
+    "level": {
+      "type": "string",
+      "enum": [
+        "h2",
+        "h3"
+      ],
+      "default": "h2"
+    },
+    "look": {
+      "type": "string",
+      "enum": [
+        "inherit",
+        "goboblo"
+      ],
+      "default": "inherit"
+    },
+    "accent": {
+      "type": "string",
+      "default": ""
+    },
+    "radius": {
+      "type": "string",
+      "default": ""
+    },
+    "lang": {
+      "type": "string",
+      "enum": [
+        "",
+        "sv",
+        "en",
+        "no",
+        "da",
+        "de"
+      ],
+      "default": ""
+    }
+  },
+  "supports": {
+    "align": [
+      "wide",
+      "full"
+    ],
+    "html": false
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css"
+}

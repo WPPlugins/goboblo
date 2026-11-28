@@ -1,0 +1,41 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "goboblo/booking",
+  "version": "0.1.1",
+  "title": "Goboblo booking",
+  "category": "goboblo",
+  "icon": "calendar-alt",
+  "description": "Your Goboblo booking box. Guests book a table right on your page.",
+  "keywords": [
+    "booking",
+    "reservation",
+    "table",
+    "goboblo"
+  ],
+  "textdomain": "goboblo",
+  "attributes": {
+    "venue": {
+      "type": "string",
+      "default": ""
+    },
+    "lang": {
+      "type": "string",
+      "default": ""
+    },
+    "campaign": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "align": [
+      "left",
+      "center",
+      "right"
+    ],
+    "html": false
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css"
+}

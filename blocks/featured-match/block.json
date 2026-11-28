@@ -1,0 +1,29 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "goboblo/featured-match",
+	"version": "0.1.1",
+	"title": "Goboblo featured match",
+	"category": "goboblo",
+	"icon": "star-filled",
+	"description": "The match you marked as featured in Goboblo, or a match you pick, with a button to book a table.",
+	"keywords": [ "featured", "match", "goboblo" ],
+	"textdomain": "goboblo",
+	"attributes": {
+		"venue": { "type": "string", "default": "" },
+		"match": { "type": "string", "default": "auto" },
+		"countdown": { "type": "boolean", "default": true },
+		"showScreen": { "type": "boolean", "default": true },
+		"buttonText": { "type": "string", "default": "" },
+		"look": { "type": "string", "enum": [ "inherit", "goboblo" ], "default": "inherit" },
+		"accent": { "type": "string", "default": "" },
+		"radius": { "type": "string", "default": "" },
+		"lang": { "type": "string", "enum": [ "", "sv", "en", "no", "da", "de" ], "default": "" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"html": false
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": [ "file:./index.css", "goboblo-matches" ]
+}

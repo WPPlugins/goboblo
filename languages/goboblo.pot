@@ -1,0 +1,2293 @@
+# Copyright (C) 2026 Goboblo
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Goboblo 0.1.0\n"
+"Report-Msgid-Bugs-To: https://goboblo.com/\n"
+"Last-Translator: Goboblo\n"
+"Language-Team: Goboblo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-10T00:00:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI\n"
+"X-Domain: goboblo\n"
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+#: goboblo.php
+msgid "Goboblo"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: goboblo.php
+msgid "https://goboblo.com/"
+msgstr ""
+
+#. Description of the plugin
+#: goboblo.php
+msgid "Put your Goboblo booking box, your events and your matches on your WordPress site with blocks or shortcodes."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:126
+#: includes/class-admin.php:717
+#: build/booking/index.js:1
+msgid "Goboblo booking"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:128
+#: includes/class-admin.php:727
+#: build/events/index.js:5
+msgid "Goboblo events"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:130
+#: includes/class-admin.php:737
+#: build/event/index.js:5
+msgid "Goboblo event"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:132
+#: includes/class-admin.php:747
+#: build/calendar/index.js:5
+msgid "Goboblo calendar"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:134
+#: build/next-match/index.js:5
+msgid "Goboblo next match"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:136
+#: build/featured-match/index.js:5
+msgid "Goboblo featured match"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:138
+#: build/countdown/index.js:5
+msgid "Goboblo countdown"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:140
+#: build/venue-info/index.js:5
+msgid "Goboblo hours and address"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:142
+#: includes/class-admin.php:758
+#: build/menu/index.js:5
+msgid "Goboblo menu"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:144
+#: build/book-button/index.js:5
+msgid "Goboblo book a table button"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:184
+#: build/book-button/index.js:5
+#: build/booking/index.js:1
+#: build/calendar/index.js:5
+#: build/countdown/index.js:5
+#: build/event/index.js:5
+#: build/events/index.js:5
+#: build/featured-match/index.js:5
+#: build/menu/index.js:5
+#: build/next-match/index.js:5
+#: build/venue-info/index.js:5
+msgid "Ask the person who runs this site to connect your Goboblo venue under Goboblo in the WordPress admin."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:187
+#: build/calendar/index.js:5
+#: build/countdown/index.js:5
+#: build/featured-match/index.js:5
+#: build/next-match/index.js:5
+msgid "Connect your venue first, and your matches show up here."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:191
+#: build/venue-info/index.js:5
+msgid "Connect your venue first, and your opening hours and address show up here."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:192
+#: build/menu/index.js:5
+msgid "Connect your venue first, and your menu shows up here."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:193
+#: build/book-button/index.js:5
+msgid "Connect your venue first, and your Book a table button shows up here."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:200
+#: build/booking/index.js:1
+msgid "Connect your venue first, and your booking box shows up here."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:201
+#: build/event/index.js:5
+#: build/events/index.js:5
+msgid "Connect your venue first, and your events show up here."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:218
+#: elementor/class-elementor-fields.php:251
+#: includes/class-admin.php:526
+#: build/book-button/index.js:5
+#: build/booking/index.js:1
+#: build/calendar/index.js:5
+#: build/countdown/index.js:5
+#: build/event/index.js:5
+#: build/events/index.js:5
+#: build/featured-match/index.js:5
+#: build/menu/index.js:5
+#: build/next-match/index.js:5
+#: build/venue-info/index.js:5
+msgid "Connect your venue"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:219
+msgid "Reload this page when your venue is connected."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:240
+#: elementor/class-elementor-fields.php:582
+#: build/event/index.js:5
+msgid "Pick an event"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:241
+msgid "Open the settings for this box and choose which event to show."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:278
+#: build/book-button/index.js:5
+#: build/countdown/index.js:5
+#: build/event/index.js:5
+#: build/events/index.js:5
+#: build/featured-match/index.js:5
+#: build/menu/index.js:5
+#: build/next-match/index.js:5
+#: build/venue-info/index.js:5
+msgid "Look"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:287
+#: build/booking/index.js:7
+msgid "Booking box"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:296
+#: build/events/index.js:5
+msgid "Events"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:302
+#: elementor/class-elementor-fields.php:425
+#: elementor/class-elementor-fields.php:428
+#: build/events/index.js:5
+msgid "Heading"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:308
+#: build/events/index.js:5
+msgid "Larger groups"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:318
+#: elementor/class-elementor-fields.php:434
+#: build/event/index.js:5
+msgid "Event"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:329
+#: build/calendar/index.js:5
+msgid "Calendar"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:335
+#: build/calendar/index.js:5
+msgid "More choices"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:346
+#: includes/class-render-matches.php:149
+#: build/next-match/index.js:5
+msgid "Next match"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:356
+#: build/featured-match/index.js:5
+msgid "Featured match"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:366
+#: build/countdown/index.js:5
+msgid "Countdown"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:377
+#: build/venue-info/index.js:5
+msgid "Hours and address"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:387
+#: includes/class-admin.php:215
+#: includes/class-admin.php:658
+#: build/menu/index.js:5
+msgid "Menu"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:397
+#: build/book-button/index.js:5
+msgid "Book a table button"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:417
+#: build/book-button/index.js:5
+#: build/booking/index.js:7
+#: build/calendar/index.js:5
+#: build/countdown/index.js:5
+#: build/event/index.js:5
+#: build/events/index.js:5
+#: build/featured-match/index.js:5
+#: build/menu/index.js:5
+#: build/next-match/index.js:5
+#: build/venue-info/index.js:5
+msgid "Venue"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:418
+#: build/booking/index.js:7
+msgid "Campaign name (optional)"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:418
+#: build/booking/index.js:7
+msgid "Give it a name and you'll see in Goboblo which page the booking came from."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:419
+#: build/events/index.js:5
+msgid "Layout"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:420
+#: build/events/index.js:5
+msgid "Featured event"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:421
+#: build/events/index.js:5
+msgid "How many events"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:422
+#: build/events/index.js:5
+msgid "Buttons for each kind of event"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:422
+#: build/events/index.js:5
+msgid "Only kinds that have events are shown."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:423
+msgid "Only what comes after the calendar"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:423
+msgid "For a box under a Goboblo calendar: leaves out the events the calendar already shows."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:424
+#: build/calendar/index.js:5
+msgid "How far ahead"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:425
+#: build/events/index.js:5
+msgid "Optional. Leave empty if the page has its own heading."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:426
+#: build/events/index.js:5
+msgid "Short text under the heading"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:427
+#: build/events/index.js:5
+msgid "Show a box for larger groups"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:427
+#: build/events/index.js:5
+msgid "The button opens your table booking."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:428
+#: includes/class-render-events.php:1096
+#: build/events/index.js:5
+msgid "Planning something bigger?"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:429
+#: build/events/index.js:5
+msgid "Text"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:430
+#: elementor/class-elementor-fields.php:442
+#: elementor/class-elementor-fields.php:460
+#: build/book-button/index.js:5
+#: build/calendar/index.js:5
+#: build/events/index.js:5
+#: build/featured-match/index.js:5
+#: build/next-match/index.js:5
+msgid "Button text"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:430
+#: elementor/class-elementor-fields.php:460
+#: includes/class-render-events.php:244
+#: build/book-button/index.js:5
+#: build/events/index.js:5
+msgctxt "events box"
+msgid "Book a table"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:431
+#: build/book-button/index.js:5
+#: build/calendar/index.js:5
+#: build/countdown/index.js:5
+#: build/event/index.js:5
+#: build/events/index.js:5
+#: build/featured-match/index.js:5
+#: build/menu/index.js:5
+#: build/next-match/index.js:5
+#: build/venue-info/index.js:5
+msgid "Colors and fonts"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:432
+#: build/book-button/index.js:5
+#: build/calendar/index.js:5
+#: build/countdown/index.js:5
+#: build/event/index.js:5
+#: build/events/index.js:5
+#: build/featured-match/index.js:5
+#: build/menu/index.js:5
+#: build/next-match/index.js:5
+#: build/venue-info/index.js:5
+msgid "Button color"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:432
+msgid "Empty = the same color as the buttons on your site. With \"Same as my Goboblo booking box\": the color from there."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:433
+#: build/book-button/index.js:5
+#: build/calendar/index.js:5
+#: build/countdown/index.js:5
+#: build/event/index.js:5
+#: build/events/index.js:5
+#: build/featured-match/index.js:5
+#: build/menu/index.js:5
+#: build/next-match/index.js:5
+#: build/venue-info/index.js:5
+msgid "Corner radius"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:433
+#: build/book-button/index.js:5
+#: build/calendar/index.js:5
+#: build/countdown/index.js:5
+#: build/event/index.js:5
+#: build/events/index.js:5
+#: build/featured-match/index.js:5
+#: build/menu/index.js:5
+#: build/next-match/index.js:5
+#: build/venue-info/index.js:5
+msgid "Empty = the radius from Goboblo."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:436
+#: build/calendar/index.js:5
+#: build/next-match/index.js:5
+msgid "Only these leagues"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:436
+#: build/calendar/index.js:5
+#: build/next-match/index.js:5
+msgid "Separate with commas, for example NFL, Premier League. Empty = every league."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:437
+#: build/calendar/index.js:5
+msgid "From date (optional)"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:437
+#: build/calendar/index.js:5
+msgid "For example a tournament. Empty = today."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:438
+#: build/calendar/index.js:5
+msgid "To date (optional)"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:438
+#: build/calendar/index.js:5
+msgid "Empty = How far ahead decides. At most 60 days."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:439
+#: build/featured-match/index.js:5
+#: build/next-match/index.js:5
+msgid "Show screens and sound"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:440
+#: build/calendar/index.js:5
+msgid "Only matches with tables to book"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:441
+#: build/next-match/index.js:5
+msgid "Say so when there are no matches"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:441
+#: build/next-match/index.js:5
+msgid "Off: the box is hidden when there are no matches."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:442
+#: includes/class-render-matches.php:417
+#: build/calendar/index.js:5
+#: build/featured-match/index.js:5
+#: build/next-match/index.js:5
+msgctxt "matches box"
+msgid "Book a table for the match"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:443
+#: build/featured-match/index.js:5
+#: build/next-match/index.js:5
+msgid "Show a countdown to kickoff"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:444
+#: build/countdown/index.js:5
+#: build/featured-match/index.js:5
+msgid "Match"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:446
+#: includes/class-render-venue.php:210
+#: build/venue-info/index.js:5
+msgid "Opening hours"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:446
+#: build/venue-info/index.js:5
+msgid "Only what you have filled in under Settings in Goboblo is shown."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:447
+#: includes/class-admin.php:793
+#: includes/class-render-venue.php:194
+#: build/venue-info/index.js:5
+msgid "Address"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:448
+#: build/venue-info/index.js:5
+msgid "Directions link (Google Maps)"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:449
+#: build/venue-info/index.js:5
+msgid "Phone number"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:450
+#: build/menu/index.js:5
+#: build/venue-info/index.js:5
+msgid "Heading level"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:451
+#: build/menu/index.js:5
+msgid "Show"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:451
+#: build/menu/index.js:5
+msgid "You change the dishes and prices in Goboblo, under Menu & QR."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:454
+#: build/calendar/index.js:5
+msgctxt "calendar setting"
+msgid "Show"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:457
+#: build/menu/index.js:5
+msgid "How many menu sections"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:457
+#: build/menu/index.js:5
+msgid "Empty = all of them."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:460
+#: build/book-button/index.js:5
+msgid "Empty = the same words as your booking box (Book a table, or Request a table)."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:464
+#: elementor/class-elementor-fields.php:465
+#: elementor/class-elementor-fields.php:467
+#: elementor/class-elementor-fields.php:475
+#: build/book-button/index.js:5
+#: build/booking/index.js:7
+#: build/calendar/index.js:5
+#: build/countdown/index.js:5
+#: build/event/index.js:5
+#: build/events/index.js:5
+#: build/featured-match/index.js:5
+#: build/menu/index.js:5
+#: build/next-match/index.js:5
+#: build/venue-info/index.js:5
+msgid "Language"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:464
+#: build/booking/index.js:7
+msgid "The language the booking box opens in. The venue language is copied from Goboblo when the venue is added."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:465
+#: build/calendar/index.js:5
+#: build/event/index.js:5
+#: build/events/index.js:5
+msgid "Buttons, dates and the booking box that Book opens use this language. Your own event texts stay as you wrote them."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:467
+#: build/countdown/index.js:5
+#: build/featured-match/index.js:5
+#: build/next-match/index.js:5
+msgid "Buttons, dates and the booking box that Book opens use this language."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:470
+#: build/venue-info/index.js:5
+msgid "Day names, times and labels use this language."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:471
+#: build/menu/index.js:5
+msgid "Labels and prices use this language. Your dishes stay as you wrote them."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:472
+#: build/book-button/index.js:5
+msgid "The button and the booking box it opens use this language."
+msgstr ""
+
+#: elementor/class-elementor-fields.php:508
+#: build/events/index.js:5
+msgid "Posters"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:509
+#: build/events/index.js:5
+msgid "List"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:510
+#: build/book-button/index.js:5
+#: build/calendar/index.js:5
+#: build/countdown/index.js:5
+#: build/event/index.js:5
+#: build/events/index.js:5
+#: build/featured-match/index.js:5
+#: build/menu/index.js:5
+#: build/next-match/index.js:5
+#: build/venue-info/index.js:5
+msgid "Same as my site"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:511
+#: build/book-button/index.js:5
+#: build/calendar/index.js:5
+#: build/countdown/index.js:5
+#: build/event/index.js:5
+#: build/events/index.js:5
+#: build/featured-match/index.js:5
+#: build/menu/index.js:5
+#: build/next-match/index.js:5
+#: build/venue-info/index.js:5
+msgid "Same as my Goboblo booking box"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:513
+#: build/menu/index.js:5
+msgid "The whole menu"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:514
+#: build/menu/index.js:5
+msgid "Food only"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:515
+#: build/menu/index.js:5
+msgid "Drinks only"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:516
+#: build/menu/index.js:5
+#: build/venue-info/index.js:5
+msgid "H2: the box stands on its own"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:517
+#: build/menu/index.js:5
+#: build/venue-info/index.js:5
+msgid "H3: the box is under a heading of its own"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:520
+#: build/book-button/index.js:5
+#: build/calendar/index.js:5
+#: build/countdown/index.js:5
+#: build/event/index.js:5
+#: build/events/index.js:5
+#: build/featured-match/index.js:5
+#: build/menu/index.js:5
+#: build/next-match/index.js:5
+#: build/venue-info/index.js:5
+msgid "Same as the page (automatic)"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:524
+#: includes/class-admin.php:212
+#: includes/class-admin.php:248
+#: build/calendar/index.js:5
+msgid "Matches and events"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:525
+#: includes/class-admin.php:656
+#: includes/class-render-calendar.php:123
+#: build/calendar/index.js:5
+msgctxt "calendar filter"
+msgid "Matches"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:526
+#: includes/class-admin.php:657
+#: includes/class-render-calendar.php:124
+#: build/calendar/index.js:5
+msgctxt "calendar filter"
+msgid "Events"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:531
+#: build/calendar/index.js:5
+msgid "1 week"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:532
+#: build/calendar/index.js:5
+msgid "2 weeks"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:533
+#: build/calendar/index.js:5
+msgid "4 weeks"
+msgstr ""
+
+#. translators: %s: venue name.
+#: elementor/class-elementor-fields.php:554
+#: build/book-button/index.js:3
+#: build/booking/index.js:3
+#: build/calendar/index.js:3
+#: build/countdown/index.js:3
+#: build/event/index.js:3
+#: build/events/index.js:3
+#: build/featured-match/index.js:3
+#: build/menu/index.js:3
+#: build/next-match/index.js:3
+#: build/venue-info/index.js:3
+#, php-format,js-format
+msgid "Default venue (%s)"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:565
+#: includes/class-admin.php:339
+#: build/booking/index.js:7
+msgid "The guest's own language"
+msgstr ""
+
+#. translators: %s: language name, e.g. English.
+#: elementor/class-elementor-fields.php:568
+#: build/booking/index.js:7
+#, php-format,js-format
+msgid "Venue language (%s)"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:577
+#: build/events/index.js:5
+msgid "The next one you can book (automatic)"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:578
+#: build/events/index.js:5
+msgid "None"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:586
+#: build/countdown/index.js:5
+msgid "The next match (automatic)"
+msgstr ""
+
+#: elementor/class-elementor-fields.php:586
+#: build/featured-match/index.js:5
+msgid "The featured match (automatic)"
+msgstr ""
+
+#: includes/class-admin.php:72
+#: includes/class-admin.php:837
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin.php:97
+#: includes/class-lyktan.php:1641
+msgid "Sorry, you are not allowed to change Goboblo settings."
+msgstr ""
+
+#: includes/class-admin.php:211
+#: includes/class-admin.php:246
+msgid "Sports bar page"
+msgstr ""
+
+#: includes/class-admin.php:211
+msgid "Big photo, next match, the calendar, menu, hours and address."
+msgstr ""
+
+#: includes/class-admin.php:212
+msgid "A calendar your guests can flip through, day by day."
+msgstr ""
+
+#: includes/class-admin.php:214
+#: includes/class-admin.php:251
+#: patterns/book-a-table.php:18
+msgctxt "pattern title"
+msgid "Book a table"
+msgstr ""
+
+#: includes/class-admin.php:214
+msgid "Your booking box on a page of its own."
+msgstr ""
+
+#: includes/class-admin.php:215
+msgid "The same menu as at the table, with prices."
+msgstr ""
+
+#: includes/class-admin.php:253
+#: includes/class-lyktan.php:1214
+msgctxt "sports bar page"
+msgid "The menu"
+msgstr ""
+
+#: includes/class-admin.php:264
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#. translators: %s: venue name.
+#: includes/class-admin.php:353
+#, php-format
+msgid "Done. %s is connected."
+msgstr ""
+
+#. translators: %s: venue name.
+#: includes/class-admin.php:356
+#, php-format
+msgid "%s is already connected."
+msgstr ""
+
+#: includes/class-admin.php:358
+msgid "That doesn't look like a venue key. A key is 24 letters and numbers. You can also paste your booking link."
+msgstr ""
+
+#: includes/class-admin.php:360
+msgid "Goboblo doesn't know that key. Check that you copied all of it."
+msgstr ""
+
+#: includes/class-admin.php:362
+msgid "We couldn't reach Goboblo just now. Try again in a minute."
+msgstr ""
+
+#. translators: %d: most venues one site can have.
+#: includes/class-admin.php:365
+#, php-format
+msgid "You can connect up to %d venues."
+msgstr ""
+
+#: includes/class-admin.php:367
+msgid "The venue is removed from this site."
+msgstr ""
+
+#. translators: %s: venue name.
+#: includes/class-admin.php:370
+#, php-format
+msgid "%s is now the default venue."
+msgstr ""
+
+#. translators: %s: venue name.
+#: includes/class-admin.php:373
+#, php-format
+msgid "%s is updated from Goboblo."
+msgstr ""
+
+#: includes/class-admin.php:375
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-admin.php:377
+msgid "The page could not be made. Try again."
+msgstr ""
+
+#: includes/class-admin.php:379
+msgid "That venue isn't connected to this site."
+msgstr ""
+
+#: includes/class-admin.php:382
+msgid "Done. The sports bar page is in your Elementor templates. In Elementor, click the folder icon and choose My Templates."
+msgstr ""
+
+#: includes/class-admin.php:384
+msgid "The sports bar page is already in your Elementor templates."
+msgstr ""
+
+#: includes/class-admin.php:386
+msgid "Elementor 3.20 or newer must be active to add the page to its templates."
+msgstr ""
+
+#: includes/class-admin.php:388
+msgid "Elementor didn't save the template. Try again, or use the pattern in the block editor."
+msgstr ""
+
+#: includes/class-admin.php:398
+msgid "Sorry, you are not allowed to access this page."
+msgstr ""
+
+#: includes/class-admin.php:461
+msgid "Paste your venue key"
+msgstr ""
+
+#: includes/class-admin.php:464
+msgid "Add venue"
+msgstr ""
+
+#: includes/class-admin.php:480
+msgid "In Goboblo: Settings → \"What do your booking box and widgets look like?\" → Share. Press Copy next to \"Website code\" and paste it here. The booking link, or just the key (24 letters and numbers), works too. We check it with Goboblo before saving."
+msgstr ""
+
+#: includes/class-admin.php:527
+msgid "Show your Goboblo booking box on this site. Guests book a table right on your page, and the booking goes straight into Goboblo."
+msgstr ""
+
+#: includes/class-admin.php:530
+msgid "Connect with Goboblo"
+msgstr ""
+
+#: includes/class-admin.php:532
+msgid "Paste a venue key instead"
+msgstr ""
+
+#: includes/class-admin.php:535
+msgid "One-click connect is coming."
+msgstr ""
+
+#: includes/class-admin.php:538
+msgid "No passwords stored"
+msgstr ""
+
+#: includes/class-admin.php:539
+msgid "Works with your theme"
+msgstr ""
+
+#: includes/class-admin.php:540
+msgid "Takes under a minute"
+msgstr ""
+
+#. translators: %s: venue name.
+#: includes/class-admin.php:564
+#, php-format
+msgid "Connected to %s"
+msgstr ""
+
+#. translators: %d: number of venues.
+#: includes/class-admin.php:567
+#, php-format
+msgid "Connected to %d venue"
+msgid_plural "Connected to %d venues"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-admin.php:573
+msgid "Your venues"
+msgstr ""
+
+#: includes/class-admin.php:581
+msgid "Default"
+msgstr ""
+
+#. translators: %s: language name, e.g. English.
+#: includes/class-admin.php:586
+#, php-format
+msgid "Booking box language: %s"
+msgstr ""
+
+#: includes/class-admin.php:589
+msgid "Key:"
+msgstr ""
+
+#: includes/class-admin.php:598
+msgid "Make default"
+msgstr ""
+
+#: includes/class-admin.php:605
+msgid "Update from Goboblo"
+msgstr ""
+
+#: includes/class-admin.php:607
+msgid "Remove"
+msgstr ""
+
+#: includes/class-admin.php:612
+msgid "The booking box language is copied from your widget in Goboblo when you add the venue. If you change it in Goboblo later, click \"Update from Goboblo\". You can also pick a language on each block."
+msgstr ""
+
+#: includes/class-admin.php:614
+msgid "Add another venue"
+msgstr ""
+
+#. translators: %s: venue name.
+#: includes/class-admin.php:631
+#, php-format
+msgid "Remove %s from this site?"
+msgstr ""
+
+#: includes/class-admin.php:634
+msgid "Booking boxes for this venue disappear from your pages. Nothing changes in Goboblo, and you can add the venue again."
+msgstr ""
+
+#: includes/class-admin.php:640
+msgid "Yes, remove"
+msgstr ""
+
+#: includes/class-admin.php:641
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-admin.php:655
+msgid "Table booking"
+msgstr ""
+
+#. translators: %s: venue name.
+#: includes/class-admin.php:669
+#, php-format
+msgid "%s has in Goboblo:"
+msgstr ""
+
+#: includes/class-admin.php:675
+msgid "Yes:"
+msgstr ""
+
+#: includes/class-admin.php:675
+msgid "No:"
+msgstr ""
+
+#: includes/class-admin.php:679
+msgid "Make a page"
+msgstr ""
+
+#: includes/class-admin.php:680
+msgid "Pick one. We make the page as a draft and open it, so you can look before you publish."
+msgstr ""
+
+#. translators: %s: the page's name, e.g. Sports bar page. Read by screen readers only.
+#: includes/class-admin.php:694
+#, php-format
+msgid "Make this page: %s"
+msgstr ""
+
+#: includes/class-admin.php:696
+msgid "Make this page"
+msgstr ""
+
+#: includes/class-admin.php:701
+msgid "Already have a page? Open it, click + and search for Goboblo."
+msgstr ""
+
+#: includes/class-admin.php:714
+msgid "Shortcodes, for the classic editor and page builders"
+msgstr ""
+
+#: includes/class-admin.php:718
+msgid "Your booking box. In the editor, click + and search for Goboblo."
+msgstr ""
+
+#. translators: %s: the shortcode.
+#: includes/class-admin.php:722
+#, php-format
+msgid "Classic editor or page builder: use the shortcode %s"
+msgstr ""
+
+#: includes/class-admin.php:728
+msgid "Your events page: dates, prices, what is left and a Book button. Everything comes from Experiences in Goboblo."
+msgstr ""
+
+#. translators: %s: the shortcode.
+#: includes/class-admin.php:732
+#: includes/class-admin.php:742
+#: includes/class-admin.php:753
+#: includes/class-admin.php:764
+#, php-format
+msgid "Shortcode: %s"
+msgstr ""
+
+#: includes/class-admin.php:738
+msgid "One event, anywhere on your site."
+msgstr ""
+
+#: includes/class-admin.php:748
+msgid "Your matches and events day by day. Guests tap a day and see what is on, with a button to book. Everything comes from Goboblo."
+msgstr ""
+
+#: includes/class-admin.php:749
+msgid "Also: Goboblo next match (with a countdown), Goboblo featured match and Goboblo countdown."
+msgstr ""
+
+#: includes/class-admin.php:759
+msgid "Your menu with prices, the same menu as at the table. You change it in Goboblo, under Menu & QR."
+msgstr ""
+
+#: includes/class-admin.php:760
+msgid "Also: Goboblo hours and address, and Goboblo book a table button."
+msgstr ""
+
+#: includes/class-admin.php:785
+msgid "A page for each event"
+msgstr ""
+
+#: includes/class-admin.php:789
+msgid "Give each event its own page, so guests can share it and Google can find it"
+msgstr ""
+
+#. translators: %s: example address of an event page.
+#: includes/class-admin.php:799
+#, php-format
+msgid "Example: %s. Leave it empty for the usual word in your site's language."
+msgstr ""
+
+#: includes/class-admin.php:803
+msgid "Your events page"
+msgstr ""
+
+#: includes/class-admin.php:805
+msgid "Find it by itself (the page with the events block)"
+msgstr ""
+
+#: includes/class-admin.php:813
+msgid "The page you chose has no Goboblo events block any more, so the plugin finds the events page by itself."
+msgstr ""
+
+#. translators: %s: page title.
+#: includes/class-admin.php:820
+#, php-format
+msgid "Now: %s. Finished events send guests here."
+msgstr ""
+
+#: includes/class-admin.php:822
+msgid "No events page yet. Add the \"Goboblo events\" block to a page, and event pages start working."
+msgstr ""
+
+#: includes/class-admin.php:844
+msgid "Show a small \"Booking by Goboblo\" line under the booking box"
+msgstr ""
+
+#: includes/class-admin.php:848
+msgid "Save"
+msgstr ""
+
+#: includes/class-lyktan.php:210
+msgid "Goboblo colors"
+msgstr ""
+
+#: includes/class-lyktan.php:1095
+msgctxt "sports bar page"
+msgid "Shown when there are no matches"
+msgstr ""
+
+#: includes/class-lyktan.php:1191
+msgctxt "sports bar page"
+msgid "Request a table for the match, and we get back to you."
+msgstr ""
+
+#: includes/class-lyktan.php:1191
+msgctxt "sports bar page"
+msgid "Book a table for the match, so you have a seat when it starts."
+msgstr ""
+
+#: includes/class-lyktan.php:1194
+msgctxt "sports bar page"
+msgid "See which matches we show and when they start."
+msgstr ""
+
+#: includes/class-lyktan.php:1197
+msgctxt "sports bar page"
+msgid "Request a table, and we get back to you."
+msgstr ""
+
+#: includes/class-lyktan.php:1197
+msgctxt "sports bar page"
+msgid "Book a table, so we have a seat ready for you."
+msgstr ""
+
+#: includes/class-lyktan.php:1205
+msgctxt "sports bar page"
+msgid "Watch the match with us"
+msgstr ""
+
+#: includes/class-lyktan.php:1205
+#: includes/class-lyktan.php:1208
+msgctxt "sports bar page"
+msgid "Welcome"
+msgstr ""
+
+#: includes/class-lyktan.php:1211
+#: patterns/events-page.php:21
+#: patterns/whats-on.php:20
+msgctxt "pattern: events heading"
+msgid "What’s on"
+msgstr ""
+
+#: includes/class-lyktan.php:1213
+msgctxt "sports bar page"
+msgid "Coming up later"
+msgstr ""
+
+#: includes/class-lyktan.php:1215
+msgctxt "sports bar page"
+msgid "Find us"
+msgstr ""
+
+#: includes/class-lyktan.php:1216
+msgctxt "sports bar page"
+msgid "See you at the next match"
+msgstr ""
+
+#: includes/class-lyktan.php:1216
+msgctxt "sports bar page"
+msgid "See you soon"
+msgstr ""
+
+#: includes/class-lyktan.php:1218
+msgctxt "sports bar page"
+msgid "Photo tip: your place when it is full and the match is on. Landscape, at least 1600 pixels wide. Click the photo and choose Replace."
+msgstr ""
+
+#: includes/class-lyktan.php:1219
+msgctxt "sports bar page"
+msgid "Photo tip: your entrance or your room, ideally in the evening. Landscape, at least 1600 pixels wide. Click the photo and choose Replace."
+msgstr ""
+
+#: includes/class-lyktan.php:1220
+msgctxt "sports bar page"
+msgid "Photo tip: a close-up of your best-selling dish. Portrait, at least 800 pixels wide. Click the photo and choose Replace."
+msgstr ""
+
+#: includes/class-lyktan.php:1495
+msgctxt "sports bar page"
+msgid "Big photo"
+msgstr ""
+
+#: includes/class-lyktan.php:1496
+msgctxt "sports bar page"
+msgid "Next match"
+msgstr ""
+
+#: includes/class-lyktan.php:1626
+msgctxt "Elementor template name"
+msgid "Goboblo – Sports bar (Lyktan)"
+msgstr ""
+
+#: includes/class-lyktan.php:1668
+msgid "A ready page for your sports bar"
+msgstr ""
+
+#: includes/class-lyktan.php:1669
+msgid "A big photo with your Book a table button, the next match with a countdown, a calendar of your matches and events, your menu, opening hours and address. A section with nothing to show stays hidden."
+msgstr ""
+
+#: includes/class-lyktan.php:1673
+msgid "The page is in your Elementor templates. In Elementor, click the folder icon and choose My Templates."
+msgstr ""
+
+#: includes/class-lyktan.php:1674
+msgid "Open it in Elementor"
+msgstr ""
+
+#: includes/class-lyktan.php:1676
+msgid "add the page to your Elementor templates. Nothing changes on your site until you use it."
+msgstr ""
+
+#: includes/class-lyktan.php:1683
+msgid "Add to Elementor templates"
+msgstr ""
+
+#: includes/class-patterns.php:54
+msgid "Ready pages and sections with your Goboblo events and booking box."
+msgstr ""
+
+#: includes/class-render-calendar.php:92
+msgid "Earlier days"
+msgstr ""
+
+#: includes/class-render-calendar.php:93
+msgid "Choose a day"
+msgstr ""
+
+#: includes/class-render-calendar.php:98
+msgid "Later days"
+msgstr ""
+
+#. translators: %d: weeks the calendar shows (1, 2 or 4).
+#: includes/class-render-calendar.php:101
+#, php-format
+msgid "%d week ahead"
+msgid_plural "%d weeks ahead"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-render-calendar.php:122
+#: includes/class-render-events.php:893
+msgid "All"
+msgstr ""
+
+#: includes/class-render-calendar.php:126
+msgctxt "calendar filter"
+msgid "Show"
+msgstr ""
+
+#. translators: %d: how many matches and events are on that day.
+#: includes/class-render-calendar.php:177
+#, php-format
+msgid "%d thing on"
+msgid_plural "%d things on"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: how many matches and events are on that day.
+#: includes/class-render-calendar.php:177
+msgid "Nothing on"
+msgstr ""
+
+#: includes/class-render-calendar.php:183
+#: includes/class-render-calendar.php:205
+#: includes/class-render-calendar.php:369
+msgid "Today"
+msgstr ""
+
+#: includes/class-render-calendar.php:205
+#: includes/class-render-calendar.php:370
+msgid "Tomorrow"
+msgstr ""
+
+#: includes/class-render-calendar.php:241
+#: includes/class-render-matches.php:149
+msgctxt "match"
+msgid "Featured"
+msgstr ""
+
+#: includes/class-render-calendar.php:251
+#: includes/class-render-matches.php:237
+msgid "New kickoff time"
+msgstr ""
+
+#: includes/class-render-calendar.php:273
+msgctxt "calendar button"
+msgid "Call us"
+msgstr ""
+
+#: includes/class-render-calendar.php:336
+msgid "No matches today."
+msgstr ""
+
+#: includes/class-render-calendar.php:337
+msgid "No matches tomorrow."
+msgstr ""
+
+#. translators: %s: a weekday, e.g. Thursday.
+#: includes/class-render-calendar.php:339
+#, php-format
+msgid "No matches on %s."
+msgstr ""
+
+#: includes/class-render-calendar.php:341
+msgid "No events today."
+msgstr ""
+
+#: includes/class-render-calendar.php:342
+msgid "No events tomorrow."
+msgstr ""
+
+#. translators: %s: a weekday, e.g. Thursday.
+#: includes/class-render-calendar.php:344
+#, php-format
+msgid "No events on %s."
+msgstr ""
+
+#: includes/class-render-calendar.php:346
+msgid "No matches or events today."
+msgstr ""
+
+#: includes/class-render-calendar.php:347
+msgid "No matches or events tomorrow."
+msgstr ""
+
+#. translators: %s: a weekday, e.g. Thursday.
+#: includes/class-render-calendar.php:349
+#, php-format
+msgid "No matches or events on %s."
+msgstr ""
+
+#: includes/class-render-calendar.php:362
+msgid "Next up"
+msgstr ""
+
+#. translators: %s: a weekday or a date, e.g. Thursday. The button that shows that day.
+#: includes/class-render-calendar.php:375
+#, php-format
+msgid "See %s"
+msgstr ""
+
+#: includes/class-render-calendar.php:377
+msgid "See today"
+msgstr ""
+
+#: includes/class-render-calendar.php:377
+msgid "See tomorrow"
+msgstr ""
+
+#: includes/class-render-events.php:163
+msgid "Sport"
+msgstr ""
+
+#: includes/class-render-events.php:164
+msgid "Quiz"
+msgstr ""
+
+#: includes/class-render-events.php:165
+msgid "Music"
+msgstr ""
+
+#: includes/class-render-events.php:166
+msgid "Food & drink"
+msgstr ""
+
+#: includes/class-render-events.php:167
+msgid "Classes"
+msgstr ""
+
+#: includes/class-render-events.php:168
+msgid "Other"
+msgstr ""
+
+#: includes/class-render-events.php:242
+msgctxt "events box"
+msgid "Request a table"
+msgstr ""
+
+#. translators: %s: day name(s) in the venue's language, e.g. "Thursday".
+#: includes/class-render-events.php:274
+#, php-format
+msgid "Every %s"
+msgstr ""
+
+#: includes/class-render-events.php:310
+#: includes/class-render-events.php:1262
+msgid "Free"
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/class-render-events.php:314
+#, php-format
+msgid "%s per booking"
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/class-render-events.php:314
+#, php-format
+msgid "%s per person"
+msgstr ""
+
+#. translators: %s: price, e.g. "$20 per person".
+#: includes/class-render-events.php:317
+#, php-format
+msgid "From %s"
+msgstr ""
+
+#. translators: %s: amount. The booking box's words for a deposit ("$10 per person deposit when you book").
+#: includes/class-render-events.php:351
+#, php-format
+msgid "%s per booking deposit when you book"
+msgstr ""
+
+#. translators: %s: amount. The booking box's words for a deposit ("$10 per person deposit when you book").
+#: includes/class-render-events.php:351
+#, php-format
+msgid "%s per person deposit when you book"
+msgstr ""
+
+#. translators: %s: the deposit line, e.g. "$10 per person deposit when you book".
+#: includes/class-render-events.php:353
+#, php-format
+msgid "%s · the rest is paid on site"
+msgstr ""
+
+#: includes/class-render-events.php:362
+msgid "Paid on site"
+msgstr ""
+
+#: includes/class-render-events.php:362
+msgid "You pay when you book"
+msgstr ""
+
+#: includes/class-render-events.php:377
+msgid "Seats available"
+msgstr ""
+
+#. translators: %d: seats left. The booking box's own words ("1 seat left", "3 seats left").
+#: includes/class-render-events.php:381
+#, php-format
+msgid "%d seat left"
+msgid_plural "%d seats left"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-render-events.php:383
+msgid "Few seats left"
+msgstr ""
+
+#: includes/class-render-events.php:385
+msgid "Sold out"
+msgstr ""
+
+#: includes/class-render-events.php:387
+#: includes/class-render-matches.php:344
+msgid "Full, waitlist open"
+msgstr ""
+
+#. translators: %s: date the booking opens.
+#: includes/class-render-events.php:391
+#, php-format
+msgid "Booking opens %s"
+msgstr ""
+
+#. translators: %s: date the booking opens.
+#: includes/class-render-events.php:391
+msgid "Booking opens soon"
+msgstr ""
+
+#: includes/class-render-events.php:393
+msgid "Drop-in"
+msgstr ""
+
+#: includes/class-render-events.php:454
+msgid "Book"
+msgstr ""
+
+#: includes/class-render-events.php:456
+#: includes/class-render-matches.php:391
+msgid "Join the waitlist"
+msgstr ""
+
+#. translators: %s: the word "Goboblo" as a link.
+#: includes/class-render-events.php:683
+#, php-format
+msgctxt "events box"
+msgid "Booking by %s"
+msgstr ""
+
+#. translators: %s: date and time of the next time.
+#: includes/class-render-events.php:728
+#, php-format
+msgid "Next: %s"
+msgstr ""
+
+#: includes/class-render-events.php:818
+msgid "Featured"
+msgstr ""
+
+#: includes/class-render-events.php:830
+msgid "Details"
+msgstr ""
+
+#. translators: %d: people.
+#: includes/class-render-events.php:849
+#, php-format
+msgid "%d person per booking"
+msgid_plural "%d people per booking"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: fewest people, 2: most people.
+#: includes/class-render-events.php:853
+#, php-format
+msgid "%1$d–%2$d people per booking"
+msgstr ""
+
+#. translators: %d: most people.
+#: includes/class-render-events.php:857
+#, php-format
+msgid "Up to %d people per booking"
+msgstr ""
+
+#. translators: %d: fewest people.
+#: includes/class-render-events.php:861
+#, php-format
+msgid "At least %d people per booking"
+msgstr ""
+
+#: includes/class-render-events.php:884
+msgid "Event types"
+msgstr ""
+
+#. translators: %s: venue name.
+#: includes/class-render-events.php:1047
+#, php-format
+msgid "Events at %s"
+msgstr ""
+
+#: includes/class-render-events.php:1059
+msgid "Nothing in this category right now."
+msgstr ""
+
+#: includes/class-render-events.php:1059
+msgid "See all events"
+msgstr ""
+
+#: includes/class-render-events.php:1061
+msgid "No events coming up right now."
+msgstr ""
+
+#: includes/class-render-events.php:1126
+msgid "This event is over."
+msgstr ""
+
+#: includes/class-render-events.php:1127
+msgid "See what’s on"
+msgstr ""
+
+#: includes/class-render-events.php:1138
+msgid "All events"
+msgstr ""
+
+#: includes/class-render-events.php:1185
+msgid "Where"
+msgstr ""
+
+#: includes/class-render-events.php:1187
+#: includes/class-render-venue.php:200
+msgid "Directions"
+msgstr ""
+
+#: includes/class-render-events.php:1231
+#: includes/class-render-events.php:1267
+msgid "Pick a date"
+msgstr ""
+
+#: includes/class-render-events.php:1252
+msgid "No booking needed"
+msgstr ""
+
+#: includes/class-render-events.php:1267
+msgid "Date"
+msgstr ""
+
+#: includes/class-render-events.php:1276
+msgid "Want a table anyway?"
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/class-render-events.php:1286
+#, php-format
+msgid "Deposit: %s per booking"
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/class-render-events.php:1286
+#, php-format
+msgid "Deposit: %s per person"
+msgstr ""
+
+#. translators: %d: hours.
+#: includes/class-render-events.php:1290
+msgid "You can cancel until it starts."
+msgstr ""
+
+#. translators: %d: hours.
+#: includes/class-render-events.php:1290
+#, php-format
+msgid "You can cancel up to %d hour before."
+msgid_plural "You can cancel up to %d hours before."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-render-events.php:1302
+msgid "Add to your booking"
+msgstr ""
+
+#. translators: %s: venue name.
+#: includes/class-render-events.php:1339
+#, php-format
+msgid "More at %s"
+msgstr ""
+
+#: includes/class-render-matches.php:182
+msgid "No matches coming up right now."
+msgstr ""
+
+#. translators: %s: TV channel, e.g. ESPN.
+#: includes/class-render-matches.php:314
+#, php-format
+msgid "TV: %s"
+msgstr ""
+
+#. translators: %d: how many screens show the match.
+#: includes/class-render-matches.php:319
+#, php-format
+msgid "%d screen"
+msgid_plural "%d screens"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-render-matches.php:321
+msgid "Big screen"
+msgstr ""
+
+#: includes/class-render-matches.php:324
+msgid "With sound"
+msgstr ""
+
+#: includes/class-render-matches.php:340
+msgid "Few tables left"
+msgstr ""
+
+#: includes/class-render-matches.php:340
+msgid "Tables available"
+msgstr ""
+
+#: includes/class-render-matches.php:342
+msgid "Fully booked"
+msgstr ""
+
+#: includes/class-render-matches.php:346
+msgid "Call us to book"
+msgstr ""
+
+#: includes/class-render-matches.php:348
+msgid "No table booking for this match"
+msgstr ""
+
+#: includes/class-render-matches.php:350
+#: includes/class-render-matches.php:459
+msgid "On now"
+msgstr ""
+
+#: includes/class-render-matches.php:415
+msgctxt "matches box"
+msgid "Request a table for the match"
+msgstr ""
+
+#. translators: a unit of the countdown to kickoff ("2 days").
+#: includes/class-render-matches.php:438
+msgid "day"
+msgid_plural "days"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: a unit of the countdown to kickoff ("5 hours").
+#: includes/class-render-matches.php:440
+msgid "hour"
+msgid_plural "hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: a unit of the countdown to kickoff ("10 minutes").
+#: includes/class-render-matches.php:442
+msgid "minute"
+msgid_plural "minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: a unit of the countdown to kickoff ("30 seconds").
+#: includes/class-render-matches.php:444
+msgid "second"
+msgid_plural "seconds"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-render-matches.php:454
+msgid "Kickoff in"
+msgstr ""
+
+#: includes/class-render-matches.php:454
+msgid "Kickoff"
+msgstr ""
+
+#: includes/class-render-matches.php:460
+msgid "Kickoff in 5 minutes"
+msgstr ""
+
+#: includes/class-render-menu.php:101
+msgid "Menu sections"
+msgstr ""
+
+#: includes/class-render-menu.php:166
+msgctxt "menu: price of a glass"
+msgid "glass"
+msgstr ""
+
+#: includes/class-render-menu.php:170
+msgctxt "menu: price of a bottle"
+msgid "bottle"
+msgstr ""
+
+#: includes/class-render-menu.php:179
+msgid "Sold out today"
+msgstr ""
+
+#: includes/class-render-venue.php:201
+msgid "(Google Maps, opens in a new tab)"
+msgstr ""
+
+#: includes/class-render-venue.php:206
+msgid "Phone"
+msgstr ""
+
+#: includes/class-render-venue.php:214
+msgid "today"
+msgstr ""
+
+#: includes/class-render-venue.php:215
+msgid "Closed"
+msgstr ""
+
+#. translators: the booking frame's title (read by screen readers).
+#: includes/class-render.php:217
+msgctxt "booking box frame"
+msgid "Book a table"
+msgstr ""
+
+#. translators: %s: the word "Goboblo" as a link.
+#: includes/class-render.php:219
+#, php-format
+msgctxt "booking box frame"
+msgid "Booking by %s"
+msgstr ""
+
+#: includes/class-render.php:550
+msgid "Goboblo: connect your venue under Goboblo in the WordPress admin, and your booking box shows up here."
+msgstr ""
+
+#: includes/class-render.php:552
+msgid "Goboblo: pick an event in the block settings."
+msgstr ""
+
+#: includes/class-render.php:554
+msgid "Goboblo: this event is not in Goboblo any more. Pick another event in the block settings."
+msgstr ""
+
+#: includes/class-render.php:556
+msgid "Goboblo: this match is not in Goboblo any more. Pick another match in the block settings."
+msgstr ""
+
+#: includes/class-render.php:558
+msgid "Goboblo: nothing to show in these weeks. Guests see nothing here until there are matches or events in Goboblo."
+msgstr ""
+
+#: includes/class-render.php:560
+msgid "Goboblo: no matches to show right now. Guests see nothing here until there are matches on your match page in Goboblo."
+msgstr ""
+
+#: includes/class-render.php:562
+msgid "Goboblo: no menu to show. Guests see nothing here until your menu in Goboblo (Menu & QR) has dishes."
+msgstr ""
+
+#: includes/class-render.php:564
+msgid "Goboblo: no opening hours, address or phone number to show. Guests see nothing here until you add them in Goboblo."
+msgstr ""
+
+#: includes/class-render.php:566
+msgid "Goboblo: table booking is off for this venue, so guests see no button here."
+msgstr ""
+
+#: includes/class-render.php:568
+msgid "Goboblo: this venue is not connected to the site. Add it under Goboblo in the WordPress admin."
+msgstr ""
+
+#: includes/class-render.php:571
+msgid "Only people who can edit the site see this note."
+msgstr ""
+
+#. translators: 1: date or "Every Thursday", 2: venue name.
+#: includes/class-seo.php:1135
+#, php-format
+msgid "%1$s at %2$s."
+msgstr ""
+
+#: patterns/book-a-table.php:14
+msgctxt "pattern: book a table heading"
+msgid "Book your table here"
+msgstr ""
+
+#: patterns/book-a-table.php:15
+msgctxt "pattern: book a table text"
+msgid "Choose a day, a time and how many people are coming."
+msgstr ""
+
+#: patterns/book-a-table.php:19
+msgctxt "pattern description"
+msgid "A heading, a short text and your booking box."
+msgstr ""
+
+#: patterns/book-a-table.php:21
+msgctxt "pattern keyword"
+msgid "booking"
+msgstr ""
+
+#: patterns/book-a-table.php:21
+msgctxt "pattern keyword"
+msgid "reservation"
+msgstr ""
+
+#: patterns/book-a-table.php:21
+msgctxt "pattern keyword"
+msgid "table"
+msgstr ""
+
+#: patterns/events-page.php:22
+msgctxt "pattern: events page text"
+msgid "See what’s coming up and book your spot."
+msgstr ""
+
+#: patterns/events-page.php:25
+msgctxt "pattern title"
+msgid "Events page"
+msgstr ""
+
+#: patterns/events-page.php:26
+msgctxt "pattern description"
+msgid "All your events on one page: a featured event, filters and a box for bigger groups. It updates by itself."
+msgstr ""
+
+#: patterns/events-page.php:28
+#: patterns/whats-on.php:26
+msgctxt "pattern keyword"
+msgid "events"
+msgstr ""
+
+#: patterns/events-page.php:28
+msgctxt "pattern keyword"
+msgid "tickets"
+msgstr ""
+
+#: patterns/events-page.php:28
+msgctxt "pattern keyword"
+msgid "calendar"
+msgstr ""
+
+#: patterns/menu-page.php:14
+msgctxt "pattern title"
+msgid "Menu page"
+msgstr ""
+
+#: patterns/menu-page.php:15
+msgctxt "pattern description"
+msgid "Your menu from Goboblo with dishes, drinks and prices, and a Book a table button. It updates by itself."
+msgstr ""
+
+#: patterns/menu-page.php:17
+#: patterns/sports-bar.php:23
+msgctxt "pattern keyword"
+msgid "menu"
+msgstr ""
+
+#: patterns/menu-page.php:17
+msgctxt "pattern keyword"
+msgid "food"
+msgstr ""
+
+#: patterns/menu-page.php:17
+msgctxt "pattern keyword"
+msgid "drinks"
+msgstr ""
+
+#: patterns/sports-bar.php:20
+msgctxt "pattern title"
+msgid "Sports bar (Lyktan)"
+msgstr ""
+
+#: patterns/sports-bar.php:21
+msgctxt "pattern description"
+msgid "A whole page for a sports bar: a big photo with your Book a table button, the next match with a countdown, a calendar of your matches and events, your menu, opening hours and address. A section with nothing to show stays hidden."
+msgstr ""
+
+#: patterns/sports-bar.php:23
+msgctxt "pattern keyword"
+msgid "sports bar"
+msgstr ""
+
+#: patterns/sports-bar.php:23
+msgctxt "pattern keyword"
+msgid "matches"
+msgstr ""
+
+#: patterns/sports-bar.php:23
+#: patterns/whats-on.php:26
+msgctxt "pattern keyword"
+msgid "front page"
+msgstr ""
+
+#: patterns/whats-on.php:23
+msgctxt "pattern title"
+msgid "What's on (for your front page)"
+msgstr ""
+
+#: patterns/whats-on.php:24
+msgctxt "pattern description"
+msgid "Your next events in a short list, with a button to book a table."
+msgstr ""
+
+#: patterns/whats-on.php:26
+msgctxt "pattern keyword"
+msgid "home"
+msgstr ""
+
+#: patterns/whats-on.php:38
+msgctxt "pattern: front page button heading"
+msgid "Want to book a table?"
+msgstr ""
+
+#. translators: %s: venue key.
+#: build/book-button/index.js:5
+#: build/booking/index.js:5
+#: build/calendar/index.js:5
+#: build/countdown/index.js:5
+#: build/event/index.js:5
+#: build/events/index.js:5
+#: build/featured-match/index.js:5
+#: build/menu/index.js:5
+#: build/next-match/index.js:5
+#: build/venue-info/index.js:5
+#, js-format
+msgid "Not connected (%s)"
+msgstr ""
+
+#: build/book-button/index.js:5
+#: build/calendar/index.js:5
+#: build/countdown/index.js:5
+#: build/event/index.js:5
+#: build/events/index.js:5
+#: build/featured-match/index.js:5
+#: build/menu/index.js:5
+#: build/next-match/index.js:5
+#: build/venue-info/index.js:5
+msgid "Empty = the color from Goboblo."
+msgstr ""
+
+#: build/countdown/index.js:5
+#: build/featured-match/index.js:5
+msgid "Loading your matches…"
+msgstr ""
+
+#: build/event/index.js:5
+#: build/events/index.js:5
+msgid "Loading your events…"
+msgstr ""
+
+#: build/event/index.js:5
+msgid "Or paste the event’s address"
+msgstr ""
+
+#: build/event/index.js:5
+msgid "The last part of the address, for example trivia-night-3f9a2c."
+msgstr ""
+
+#: build/event/index.js:5
+msgid "Pick the event to show."
+msgstr ""
+
+#: build/booking/block.json
+msgctxt "block title"
+msgid "Goboblo booking"
+msgstr ""
+
+#: build/booking/block.json
+msgctxt "block description"
+msgid "Your Goboblo booking box. Guests book a table right on your page."
+msgstr ""
+
+#: build/booking/block.json
+#: build/book-button/block.json
+msgctxt "block keyword"
+msgid "booking"
+msgstr ""
+
+#: build/booking/block.json
+#: build/book-button/block.json
+msgctxt "block keyword"
+msgid "reservation"
+msgstr ""
+
+#: build/booking/block.json
+msgctxt "block keyword"
+msgid "table"
+msgstr ""
+
+#: build/booking/block.json
+#: build/events/block.json
+#: build/event/block.json
+#: build/calendar/block.json
+#: build/next-match/block.json
+#: build/featured-match/block.json
+#: build/countdown/block.json
+#: build/venue-info/block.json
+#: build/menu/block.json
+#: build/book-button/block.json
+msgctxt "block keyword"
+msgid "goboblo"
+msgstr ""
+
+#: build/events/block.json
+msgctxt "block title"
+msgid "Goboblo events"
+msgstr ""
+
+#: build/events/block.json
+msgctxt "block description"
+msgid "Your events from Goboblo: dates, prices, what's left and a Book button. Updates by itself."
+msgstr ""
+
+#: build/events/block.json
+#: build/calendar/block.json
+msgctxt "block keyword"
+msgid "events"
+msgstr ""
+
+#: build/events/block.json
+#: build/event/block.json
+msgctxt "block keyword"
+msgid "evenemang"
+msgstr ""
+
+#: build/events/block.json
+msgctxt "block keyword"
+msgid "quiz"
+msgstr ""
+
+#: build/events/block.json
+#: build/event/block.json
+msgctxt "block keyword"
+msgid "tickets"
+msgstr ""
+
+#: build/event/block.json
+msgctxt "block title"
+msgid "Goboblo event"
+msgstr ""
+
+#: build/event/block.json
+msgctxt "block description"
+msgid "One event from Goboblo with its dates and a Book button."
+msgstr ""
+
+#: build/event/block.json
+msgctxt "block keyword"
+msgid "event"
+msgstr ""
+
+#: build/calendar/block.json
+msgctxt "block title"
+msgid "Goboblo calendar"
+msgstr ""
+
+#: build/calendar/block.json
+msgctxt "block description"
+msgid "Your matches and events from Goboblo, day by day. Guests tap a day and see what is on, with a button to book. Updates by itself."
+msgstr ""
+
+#: build/calendar/block.json
+msgctxt "block keyword"
+msgid "calendar"
+msgstr ""
+
+#: build/calendar/block.json
+msgctxt "block keyword"
+msgid "matches"
+msgstr ""
+
+#: build/calendar/block.json
+msgctxt "block keyword"
+msgid "sport"
+msgstr ""
+
+#: build/next-match/block.json
+msgctxt "block title"
+msgid "Goboblo next match"
+msgstr ""
+
+#: build/next-match/block.json
+msgctxt "block description"
+msgid "Your next match from Goboblo, big, with a countdown to kickoff and a button to book a table."
+msgstr ""
+
+#: build/next-match/block.json
+msgctxt "block keyword"
+msgid "next match"
+msgstr ""
+
+#: build/next-match/block.json
+#: build/featured-match/block.json
+#: build/countdown/block.json
+msgctxt "block keyword"
+msgid "match"
+msgstr ""
+
+#: build/featured-match/block.json
+msgctxt "block title"
+msgid "Goboblo featured match"
+msgstr ""
+
+#: build/featured-match/block.json
+msgctxt "block description"
+msgid "The match you marked as featured in Goboblo, or a match you pick, with a button to book a table."
+msgstr ""
+
+#: build/featured-match/block.json
+msgctxt "block keyword"
+msgid "featured"
+msgstr ""
+
+#: build/countdown/block.json
+msgctxt "block title"
+msgid "Goboblo countdown"
+msgstr ""
+
+#: build/countdown/block.json
+msgctxt "block description"
+msgid "A countdown to kickoff of your next match, or a match you pick."
+msgstr ""
+
+#: build/countdown/block.json
+msgctxt "block keyword"
+msgid "countdown"
+msgstr ""
+
+#: build/venue-info/block.json
+msgctxt "block title"
+msgid "Goboblo hours and address"
+msgstr ""
+
+#: build/venue-info/block.json
+msgctxt "block description"
+msgid "Your opening hours, address with a map link, and phone number from Goboblo. Only what you have filled in is shown."
+msgstr ""
+
+#: build/venue-info/block.json
+msgctxt "block keyword"
+msgid "opening hours"
+msgstr ""
+
+#: build/venue-info/block.json
+msgctxt "block keyword"
+msgid "address"
+msgstr ""
+
+#: build/venue-info/block.json
+msgctxt "block keyword"
+msgid "map"
+msgstr ""
+
+#: build/venue-info/block.json
+msgctxt "block keyword"
+msgid "phone"
+msgstr ""
+
+#: build/menu/block.json
+msgctxt "block title"
+msgid "Goboblo menu"
+msgstr ""
+
+#: build/menu/block.json
+msgctxt "block description"
+msgid "Your menu from Goboblo: dishes, drinks and prices, the same menu as at the table. Updates by itself."
+msgstr ""
+
+#: build/menu/block.json
+msgctxt "block keyword"
+msgid "menu"
+msgstr ""
+
+#: build/menu/block.json
+msgctxt "block keyword"
+msgid "food"
+msgstr ""
+
+#: build/menu/block.json
+msgctxt "block keyword"
+msgid "drinks"
+msgstr ""
+
+#: build/menu/block.json
+msgctxt "block keyword"
+msgid "meny"
+msgstr ""
+
+#: build/book-button/block.json
+msgctxt "block title"
+msgid "Goboblo book a table button"
+msgstr ""
+
+#: build/book-button/block.json
+msgctxt "block description"
+msgid "A button that opens your booking box. It says what your booking box says (book or request a table), and it is hidden when table booking is off."
+msgstr ""
+
+#: build/book-button/block.json
+msgctxt "block keyword"
+msgid "book"
+msgstr ""
+
+#: build/book-button/block.json
+msgctxt "block keyword"
+msgid "button"
+msgstr ""

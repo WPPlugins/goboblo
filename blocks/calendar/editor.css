@@ -1,0 +1,5 @@
+/* Editor only: clicks on the preview select the block instead of following links or switching days. */
+.wp-block-goboblo-calendar a,
+.wp-block-goboblo-calendar button {
+	pointer-events: none;
+}

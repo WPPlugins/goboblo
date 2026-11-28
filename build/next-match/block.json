@@ -1,0 +1,82 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "goboblo/next-match",
+  "version": "0.1.1",
+  "title": "Goboblo next match",
+  "category": "goboblo",
+  "icon": "clock",
+  "description": "Your next match from Goboblo, big, with a countdown to kickoff and a button to book a table.",
+  "keywords": [
+    "next match",
+    "match",
+    "goboblo"
+  ],
+  "textdomain": "goboblo",
+  "attributes": {
+    "venue": {
+      "type": "string",
+      "default": ""
+    },
+    "league": {
+      "type": "string",
+      "default": ""
+    },
+    "countdown": {
+      "type": "boolean",
+      "default": true
+    },
+    "showScreen": {
+      "type": "boolean",
+      "default": true
+    },
+    "buttonText": {
+      "type": "string",
+      "default": ""
+    },
+    "showEmpty": {
+      "type": "boolean",
+      "default": false
+    },
+    "look": {
+      "type": "string",
+      "enum": [
+        "inherit",
+        "goboblo"
+      ],
+      "default": "inherit"
+    },
+    "accent": {
+      "type": "string",
+      "default": ""
+    },
+    "radius": {
+      "type": "string",
+      "default": ""
+    },
+    "lang": {
+      "type": "string",
+      "enum": [
+        "",
+        "sv",
+        "en",
+        "no",
+        "da",
+        "de"
+      ],
+      "default": ""
+    }
+  },
+  "supports": {
+    "align": [
+      "wide",
+      "full"
+    ],
+    "html": false
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": [
+    "file:./index.css",
+    "goboblo-matches"
+  ]
+}

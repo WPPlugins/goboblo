@@ -1,0 +1,118 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "goboblo/events",
+  "version": "0.1.1",
+  "title": "Goboblo events",
+  "category": "goboblo",
+  "icon": "tickets-alt",
+  "description": "Your events from Goboblo: dates, prices, what's left and a Book button. Updates by itself.",
+  "keywords": [
+    "events",
+    "evenemang",
+    "quiz",
+    "tickets",
+    "goboblo"
+  ],
+  "textdomain": "goboblo",
+  "attributes": {
+    "venue": {
+      "type": "string",
+      "default": ""
+    },
+    "align": {
+      "type": "string",
+      "enum": [
+        "",
+        "wide",
+        "full"
+      ],
+      "default": "wide"
+    },
+    "layout": {
+      "type": "string",
+      "enum": [
+        "posters",
+        "list"
+      ],
+      "default": "posters"
+    },
+    "featured": {
+      "type": "string",
+      "default": "auto"
+    },
+    "filters": {
+      "type": "boolean",
+      "default": true
+    },
+    "limit": {
+      "type": "number",
+      "default": 12
+    },
+    "heading": {
+      "type": "string",
+      "default": ""
+    },
+    "intro": {
+      "type": "string",
+      "default": ""
+    },
+    "largeParty": {
+      "type": "boolean",
+      "default": false
+    },
+    "later": {
+      "type": "boolean",
+      "default": false
+    },
+    "largePartyHeading": {
+      "type": "string",
+      "default": ""
+    },
+    "largePartyText": {
+      "type": "string",
+      "default": ""
+    },
+    "largePartyButton": {
+      "type": "string",
+      "default": ""
+    },
+    "look": {
+      "type": "string",
+      "enum": [
+        "inherit",
+        "goboblo"
+      ],
+      "default": "inherit"
+    },
+    "accent": {
+      "type": "string",
+      "default": ""
+    },
+    "radius": {
+      "type": "string",
+      "default": ""
+    },
+    "lang": {
+      "type": "string",
+      "enum": [
+        "",
+        "sv",
+        "en",
+        "no",
+        "da",
+        "de"
+      ],
+      "default": ""
+    }
+  },
+  "supports": {
+    "align": [
+      "wide",
+      "full"
+    ],
+    "html": false
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css"
+}

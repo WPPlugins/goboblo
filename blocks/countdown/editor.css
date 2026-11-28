@@ -1,0 +1,4 @@
+/* Editor only: clicks on the preview select the block instead of following links. */
+.wp-block-goboblo-countdown a {
+	pointer-events: none;
+}

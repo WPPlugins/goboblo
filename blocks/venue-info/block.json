@@ -1,0 +1,30 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "goboblo/venue-info",
+	"version": "0.1.1",
+	"title": "Goboblo hours and address",
+	"category": "goboblo",
+	"icon": "location",
+	"description": "Your opening hours, address with a map link, and phone number from Goboblo. Only what you have filled in is shown.",
+	"keywords": [ "opening hours", "address", "map", "phone", "goboblo" ],
+	"textdomain": "goboblo",
+	"attributes": {
+		"venue": { "type": "string", "default": "" },
+		"showHours": { "type": "boolean", "default": true },
+		"showAddress": { "type": "boolean", "default": true },
+		"showMap": { "type": "boolean", "default": true },
+		"showPhone": { "type": "boolean", "default": true },
+		"level": { "type": "string", "enum": [ "h2", "h3" ], "default": "h2" },
+		"look": { "type": "string", "enum": [ "inherit", "goboblo" ], "default": "inherit" },
+		"accent": { "type": "string", "default": "" },
+		"radius": { "type": "string", "default": "" },
+		"lang": { "type": "string", "enum": [ "", "sv", "en", "no", "da", "de" ], "default": "" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"html": false
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css"
+}

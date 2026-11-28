@@ -1,0 +1,445 @@
+/* Goboblo settings page. WordPress's own .card and .button do most of the work;
+   this file only adds the Goboblo mark, the plum button and a layout that holds
+   at 320 px. */
+
+.goboblo-admin {
+	--goboblo-plum: #6e3a5f;
+	--goboblo-plum-dark: #5a2f4e;
+	--goboblo-green: #1a7f37;
+}
+
+.goboblo-admin .goboblo-card {
+	max-width: 560px;
+	min-width: 0;
+	box-sizing: border-box;
+	overflow-wrap: anywhere;
+}
+
+.goboblo-admin .goboblo-card h2 {
+	margin-top: 0.4em;
+	overflow-wrap: anywhere;
+}
+
+.goboblo-brand {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0 0 4px;
+	font-weight: 600;
+	color: var(--goboblo-plum);
+}
+
+.goboblo-brand__mark {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 28px;
+	height: 28px;
+	border-radius: 8px;
+	background: var(--goboblo-plum);
+	color: #fff;
+	font-size: 16px;
+	line-height: 1;
+}
+
+.wp-core-ui .button-primary.goboblo-button {
+	background: var(--goboblo-plum);
+	border-color: var(--goboblo-plum);
+	color: #fff;
+}
+
+.wp-core-ui .button-primary.goboblo-button:hover,
+.wp-core-ui .button-primary.goboblo-button:focus {
+	background: var(--goboblo-plum-dark);
+	border-color: var(--goboblo-plum-dark);
+	color: #fff;
+}
+
+.wp-core-ui .button-primary.goboblo-button:focus {
+	box-shadow: 0 0 0 1px #fff, 0 0 0 3px var(--goboblo-plum);
+}
+
+/* Off until "Connect with Goboblo" exists (W5): still plum, clearly inactive. */
+.wp-core-ui .button-primary.goboblo-button:disabled,
+.wp-core-ui .button-primary.goboblo-button[disabled] {
+	background: var(--goboblo-plum) !important;
+	border-color: var(--goboblo-plum) !important;
+	color: #fff !important;
+	opacity: 0.55;
+	cursor: not-allowed;
+}
+
+.goboblo-connect {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+}
+
+.goboblo-soon {
+	color: #50575e;
+	font-size: 13px;
+}
+
+.goboblo-paste {
+	margin: 12px 0;
+}
+
+.goboblo-paste summary {
+	cursor: pointer;
+	color: #2271b1;
+	text-decoration: underline;
+	min-height: 24px;
+	line-height: 24px;
+}
+
+.goboblo-paste summary:focus-visible {
+	outline: 2px solid var(--goboblo-plum);
+	outline-offset: 2px;
+}
+
+.goboblo-paste__form {
+	margin-top: 10px;
+}
+
+.goboblo-paste__form label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 4px;
+}
+
+.goboblo-paste__row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.goboblo-paste__row input {
+	flex: 1 1 220px;
+	min-width: 0;
+	max-width: 100%;
+}
+
+.goboblo-facts {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 0;
+	margin: 16px 0 0;
+	padding: 12px 0 0;
+	border-top: 1px solid #dcdcde;
+	color: #50575e;
+	font-size: 13px;
+}
+
+.goboblo-facts li {
+	margin: 0;
+}
+
+.goboblo-facts li:not(:last-child)::after {
+	content: "·";
+	padding: 0 8px;
+}
+
+.goboblo-connected {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	margin: 8px 0 12px;
+	padding: 8px 12px;
+	border-left: 4px solid var(--goboblo-green);
+	background: #edfaef;
+	color: #0a4b1e;
+}
+
+.goboblo-connected .dashicons {
+	color: var(--goboblo-green);
+	flex: none;
+}
+
+.goboblo-venues {
+	margin: 0 0 12px;
+}
+
+.goboblo-venue {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px 12px;
+	margin: 0;
+	padding: 10px 0;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.goboblo-venue__info {
+	flex: 1 1 220px;
+	min-width: 0;
+}
+
+.goboblo-venue__name {
+	overflow-wrap: anywhere;
+}
+
+.goboblo-venue__meta {
+	display: block;
+	color: #50575e;
+	font-size: 12px;
+	overflow-wrap: anywhere;
+}
+
+.goboblo-venue__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+
+.goboblo-venue__actions form {
+	margin: 0;
+}
+
+.wp-core-ui .goboblo-venue__actions .button.goboblo-remove {
+	color: #b32d2e;
+	border-color: #b32d2e;
+}
+
+.wp-core-ui .goboblo-venue__actions .button.goboblo-remove:hover,
+.wp-core-ui .goboblo-venue__actions .button.goboblo-remove:focus {
+	color: #8a2424;
+	border-color: #8a2424;
+	background: #fcf0f1;
+}
+
+.goboblo-badge {
+	display: inline-block;
+	margin-left: 6px;
+	padding: 0 6px;
+	border-radius: 999px;
+	background: #f6eef4;
+	color: var(--goboblo-plum);
+	font-size: 11px;
+	line-height: 18px;
+}
+
+.goboblo-blocks {
+	margin: 0;
+}
+
+.goboblo-blocks li span {
+	display: block;
+}
+
+.goboblo-confirm__form {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 0 0 10px;
+}
+
+.wp-core-ui .button-primary.goboblo-button--danger {
+	background: #b32d2e;
+	border-color: #b32d2e;
+}
+
+.wp-core-ui .button-primary.goboblo-button--danger:hover,
+.wp-core-ui .button-primary.goboblo-button--danger:focus {
+	background: #8a2424;
+	border-color: #8a2424;
+}
+
+.goboblo-admin input.goboblo-base {
+	width: 12em;
+	max-width: 100%;
+	margin: 0 2px;
+}
+
+.goboblo-admin .goboblo-card h3 {
+	margin: 1.5em 0 0.5em;
+}
+
+.goboblo-admin #goboblo-events-page {
+	max-width: 100%;
+}
+
+.goboblo-admin .goboblo-warning {
+	margin: 0 0 8px;
+	padding: 6px 10px;
+	border-left: 4px solid #dba617;
+	background: #fcf9e8;
+}
+
+/* v2: what the venue has in Goboblo (a plain list: a tick and the word, nothing to press), and "Make a page": four ready pages, one button each. */
+.goboblo-admin .goboblo-has-label {
+	margin: 0 0 6px;
+	color: #50575e;
+}
+
+.goboblo-has {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px 16px;
+	margin: 0 0 18px;
+}
+
+.goboblo-has li {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	margin: 0;
+}
+
+.goboblo-has li::before {
+	content: "\2713";
+	color: var(--goboblo-green);
+	font-weight: 700;
+}
+
+.goboblo-has li.is-off {
+	color: #50575e;
+}
+
+.goboblo-has li.is-off::before {
+	content: "\2013";
+	color: #50575e;
+}
+
+.goboblo-ready {
+	display: grid;
+	gap: 10px;
+	margin: 12px 0;
+}
+
+.goboblo-ready__page {
+	display: grid;
+	grid-template-columns: 76px minmax(0, 1fr) auto;
+	align-items: center;
+	gap: 8px 14px;
+	margin: 0;
+	padding: 10px 12px;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+}
+
+/* The page to make first (Goboblo_Admin::ready_pages()): the one with the filled button. */
+.goboblo-ready__page--main {
+	border-color: var(--goboblo-plum);
+	box-shadow: inset 0 0 0 1px var(--goboblo-plum);
+}
+
+/* A small drawing of each page (decoration: the words beside it say what the page has). */
+.goboblo-ready__page::before {
+	content: "";
+	height: 56px;
+	border-radius: 3px;
+	background:
+		linear-gradient(#1a191640, #1a191640) 6px 8px / 64px 5px no-repeat,
+		linear-gradient(#1a191640, #1a191640) 6px 19px / 50px 5px no-repeat,
+		linear-gradient(#1a191640, #1a191640) 6px 30px / 58px 5px no-repeat,
+		linear-gradient(#1a191640, #1a191640) 6px 41px / 40px 5px no-repeat,
+		#f3ecdf;
+}
+
+.goboblo-ready__page--sports-bar::before {
+	background:
+		linear-gradient(#c9a15b, #c9a15b) 6px 30px / 26px 7px no-repeat,
+		linear-gradient(#ffffff, #ffffff) 6px 9px / 44px 6px no-repeat,
+		linear-gradient(#ffffff80, #ffffff80) 6px 19px / 58px 4px no-repeat,
+		repeating-linear-gradient(90deg, #ffffff59 0 7px, #0000 7px 9.5px) 6px 43px / 64px 7px no-repeat,
+		#0c1410;
+}
+
+.goboblo-ready__page--calendar::before {
+	background:
+		linear-gradient(#c9a15b, #c9a15b) 15.5px 8px / 7px 10px no-repeat,
+		repeating-linear-gradient(90deg, #1a191640 0 7px, #0000 7px 9.5px) 6px 8px / 64px 10px no-repeat,
+		linear-gradient(#1a191640, #1a191640) 6px 25px / 64px 9px no-repeat,
+		linear-gradient(#1a191640, #1a191640) 6px 39px / 64px 9px no-repeat,
+		#f3ecdf;
+}
+
+.goboblo-ready__page--book::before {
+	background:
+		linear-gradient(#1a191640, #1a191640) 6px 8px / 40px 5px no-repeat,
+		linear-gradient(#1a191626, #1a191626) 6px 19px / 64px 12px no-repeat,
+		linear-gradient(#c9a15b, #c9a15b) 6px 38px / 64px 10px no-repeat,
+		#f3ecdf;
+}
+
+.goboblo-admin .goboblo-card .goboblo-ready__page h3 {
+	margin: 0;
+	font-size: 14px;
+}
+
+.goboblo-ready__page p {
+	margin: 2px 0 0;
+	color: #50575e;
+}
+
+.goboblo-ready__page form {
+	margin: 0;
+}
+
+.wp-core-ui .goboblo-ready .button-primary {
+	background: var(--goboblo-plum);
+	border-color: var(--goboblo-plum);
+	color: #fff;
+}
+
+.wp-core-ui .goboblo-ready .button-primary:hover,
+.wp-core-ui .goboblo-ready .button-primary:focus {
+	background: var(--goboblo-plum-dark);
+	border-color: var(--goboblo-plum-dark);
+	color: #fff;
+}
+
+.wp-core-ui .goboblo-ready .button-primary:focus {
+	box-shadow: 0 0 0 1px #fff, 0 0 0 3px var(--goboblo-plum);
+}
+
+/* The other three pages: the same plum as the first, as an outline, so the list has one colour. */
+.wp-core-ui .goboblo-ready .button-secondary {
+	border-color: var(--goboblo-plum);
+	color: var(--goboblo-plum);
+}
+
+.wp-core-ui .goboblo-ready .button-secondary:hover,
+.wp-core-ui .goboblo-ready .button-secondary:focus {
+	border-color: var(--goboblo-plum-dark);
+	color: var(--goboblo-plum-dark);
+}
+
+.wp-core-ui .goboblo-ready .button-secondary:focus {
+	box-shadow: 0 0 0 1px var(--goboblo-plum);
+}
+
+.goboblo-more summary {
+	cursor: pointer;
+	color: #2271b1;
+	text-decoration: underline;
+	min-height: 24px;
+	line-height: 24px;
+}
+
+.goboblo-more summary:focus-visible {
+	outline: 2px solid var(--goboblo-plum);
+	outline-offset: 2px;
+}
+
+.goboblo-more[open] summary {
+	margin-bottom: 10px;
+}
+
+/* A narrow screen: the button under the words, as wide as the row. */
+@media (max-width: 600px) {
+	.goboblo-ready__page {
+		grid-template-columns: 56px minmax(0, 1fr);
+	}
+
+	.goboblo-ready__page form {
+		grid-column: 1 / -1;
+	}
+
+	.goboblo-ready__page form .button {
+		width: 100%;
+		min-height: 40px;
+	}
+}

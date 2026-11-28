@@ -1,0 +1,20 @@
+:is([class*=elementor-widget-goboblo-],.elementor-page.goboblo-event-page) .gb-ev:not(.gb-ev--goboblo){--gb-y:clamp(0,(.179 - .2126*r - .7152*g - .0722*b)*99999,1)}
+:is([class*=elementor-widget-goboblo-],.elementor-page.goboblo-event-page) .gb-ev:not(.gb-ev--goboblo) :is(h1,h2,h3,h4,h5,h6,a):not(.gb-ev-h){color:inherit!important}
+:is([class*=elementor-widget-goboblo-],.elementor-page.goboblo-event-page) .gb-ev:not(.gb-ev--goboblo):not(.gb-el-theme-fonts){font-family:var(--e-global-typography-text-font-family),sans-serif;font-weight:var(--e-global-typography-text-font-weight,inherit)}
+:is([class*=elementor-widget-goboblo-],.elementor-page.goboblo-event-page) .gb-ev:not(.gb-ev--goboblo):not(.gb-el-theme-fonts) :is(.gb-ev-title,.gb-ev-name,.gb-ev-dtitle,.gb-cal__name,.gb-cal__dayname,.gb-match__teams){font-family:var(--e-global-typography-primary-font-family),sans-serif;font-weight:var(--e-global-typography-primary-font-weight,600)}
+:is([class*=elementor-widget-goboblo-],.elementor-page.goboblo-event-page) .gb-ev:not(.gb-ev--goboblo):not(.gb-el-theme-fonts) .gb-ev-btn{font-family:var(--e-global-typography-accent-font-family),sans-serif;font-weight:var(--e-global-typography-accent-font-weight,600)}
+:is([class*=elementor-widget-goboblo-],.elementor-page.goboblo-event-page) .gb-ev:not(.gb-ev--goboblo) .gb-ev-status--bookable::before{background:#278a4e}
+:is([class*=elementor-widget-goboblo-],.elementor-page.goboblo-event-page) .gb-ev:not(.gb-ev--goboblo) .gb-ev-prose a{text-decoration:underline}
+:is([class*=elementor-widget-goboblo-],.elementor-page.goboblo-event-page) .gb-ev:not(.gb-ev--goboblo) .gb-ev-meta li::before{background:currentColor}
+.elementor-page.goboblo-event-page .gb-ev--page{max-width:calc(min(1140px,100vw - 2rem) + max(0px,100vw - 100% - 2rem)*999)}
+.elementor-page.goboblo-event-page{--page-title-display:block}
+@media (min-width:576px){.elementor-page.goboblo-event-page:has(#site-header:not(.header-full-width)>.header-inner) .gb-ev--page{--gb-hw:500px;max-width:calc(var(--gb-hw) + max(0px,100vw - 100% - 2rem)*999)}}
+@media (min-width:768px){.elementor-page.goboblo-event-page:has(#site-header:not(.header-full-width)>.header-inner) .gb-ev--page{--gb-hw:600px}}
+@media (min-width:992px){.elementor-page.goboblo-event-page:has(#site-header:not(.header-full-width)>.header-inner) .gb-ev--page{--gb-hw:800px}}
+@media (min-width:1200px){.elementor-page.goboblo-event-page:has(#site-header:not(.header-full-width)>.header-inner) .gb-ev--page{--gb-hw:1140px}}
+@supports (color:color(from red srgb-linear clamp(0,(.179 - r)*9,1) g b / 1)){
+@container not (style(--e-global-color-accent:#61CE70) or style(--e-global-color-accent:#61ce70)){
+:is([class*=elementor-widget-goboblo-],.elementor-page.goboblo-event-page) .gb-ev:not(.gb-ev--goboblo):not(.gb-ev--own-accent):not(.gb-el-theme-colors) .gb-ev-btn:not(.gb-ev-btn--ghost),:is([class*=elementor-widget-goboblo-],.elementor-page.goboblo-event-page) .gb-ev:not(.gb-ev--goboblo):not(.gb-ev--own-accent):not(.gb-el-theme-colors) .gb-cal button.gb-cal__day[aria-selected=true]{background:rgb(from var(--e-global-color-accent,var(--gb-accent)) r g b / 1);border-color:rgb(from var(--e-global-color-accent,var(--gb-accent)) r g b / 1)}
+:is([class*=elementor-widget-goboblo-],.elementor-page.goboblo-event-page) .gb-ev:not(.gb-ev--goboblo):not(.gb-ev--own-accent):not(.gb-el-theme-colors) .gb-ev-btn:not(.gb-ev-btn--ghost)>span:first-child,:is([class*=elementor-widget-goboblo-],.elementor-page.goboblo-event-page) .gb-ev:not(.gb-ev--goboblo):not(.gb-ev--own-accent):not(.gb-el-theme-colors) .gb-cal button.gb-cal__day[aria-selected=true]{color:color(from var(--e-global-color-accent,var(--gb-accent)) srgb-linear var(--gb-y) var(--gb-y) var(--gb-y) / 1)}
+}
+}

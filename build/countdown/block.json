@@ -1,0 +1,66 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "goboblo/countdown",
+  "version": "0.1.1",
+  "title": "Goboblo countdown",
+  "category": "goboblo",
+  "icon": "backup",
+  "description": "A countdown to kickoff of your next match, or a match you pick.",
+  "keywords": [
+    "countdown",
+    "match",
+    "goboblo"
+  ],
+  "textdomain": "goboblo",
+  "attributes": {
+    "venue": {
+      "type": "string",
+      "default": ""
+    },
+    "match": {
+      "type": "string",
+      "default": "auto"
+    },
+    "look": {
+      "type": "string",
+      "enum": [
+        "inherit",
+        "goboblo"
+      ],
+      "default": "inherit"
+    },
+    "accent": {
+      "type": "string",
+      "default": ""
+    },
+    "radius": {
+      "type": "string",
+      "default": ""
+    },
+    "lang": {
+      "type": "string",
+      "enum": [
+        "",
+        "sv",
+        "en",
+        "no",
+        "da",
+        "de"
+      ],
+      "default": ""
+    }
+  },
+  "supports": {
+    "align": [
+      "wide",
+      "full"
+    ],
+    "html": false
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": [
+    "file:./index.css",
+    "goboblo-matches"
+  ]
+}

@@ -1,0 +1,588 @@
+/*
+ * The sports bar page (W9, pattern "Sports bar (Lyktan)" and the Elementor template): only on pages
+ * that have it (Goboblo_Lyktan::enqueue()). The boxes' own form (menu, hours and address, the table
+ * button) is in goboblo.css, so they also stand alone; this file is the page around them.
+ *
+ *   .gb-ly                      the page (block editor: the outer group; Elementor: every section)
+ *   .is-style-gb-ly-goboblo     "Goboblo colors" (block style of the group); Elementor: .gb-ly--goboblo
+ *   .gb-ly-s--sida|band|panel|papper|foto   a section's surface: the palette's --bg --ink --mut --rule
+ *                               --rule2 --kort --acc --btn --btn-ink --btn-hov --ok --fa --full (inline
+ *                               palette CSS, Goboblo_Palette::css(); only in "Goboblo colors")
+ *   .gb-ly-hero, .gb-ly-visit   the two photos (core/cover; Elementor: a section with a background)
+ *   .gb-ly-next, .gb-ly-matches, .gb-ly-events, .gb-ly-menu, .gb-ly-last   the sections
+ *   .gb-ly-kicker, .gb-ly-title, .gb-ly-lede, .gb-ly-h, .gb-ly-photo        the page's own texts and photo
+ *   --natt --ton --ton-stark --ton-svag --sloja   on the colour mode's element
+ *
+ * Two looks. The site's own colours (no block style): the layout only, in the theme's fonts and
+ * colours. "Goboblo colors": Lyktan's form, the venue's palette, the display face below.
+ * Type roles in "Goboblo colors": display (headings, team names, league band, dish groups) =
+ * Libre Caslon Display, shipped with the plugin (SIL OFL, assets/lyktan/OFL-libre-caslon.txt);
+ * text = the theme's own body font; numbers = the body font, tabular.
+ */
+@font-face {
+	font-family: "Goboblo Caslon";
+	src: url(lyktan/libre-caslon-display-400.woff2) format("woff2");
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+/* ── The page: full width, one measure ─────────────────────────────────────── */
+.gb-ly {
+	--ly-w: 1240px;
+	--ly-pad: clamp(1.25rem, 4vw, 2.5rem);
+	--ly-edge: max(var(--ly-pad), calc((100% - var(--ly-w)) / 2));
+	--ly-display: inherit;
+	--ly-r: 18px;
+	--ly-hb: clamp(2.5rem, 6vw, 4.5rem);
+	/* The page measures itself (not the window): in a narrow column of a wide window it stays in its phone form. */
+	container: gb-ly / inline-size;
+}
+:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) {
+	--ly-display: "Goboblo Caslon", "Libre Caslon Display", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+}
+/* Themes without theme.json (Kadence, GeneratePress) put a .wp-block-group__inner-container in every
+   group: the page's and the sections' are made plain, so the sections below decide the measure. */
+.wp-block-group.gb-ly,
+.wp-block-group.gb-ly > .wp-block-group__inner-container,
+.gb-ly .gb-ly-section > .wp-block-group__inner-container {
+	max-width: none;
+	padding: 0 !important;
+}
+:where(.wp-block-group.gb-ly, .wp-block-group.gb-ly > .wp-block-group__inner-container) > :is(.gb-ly-section, .gb-ly-hero, .gb-ly-visit)[class] {
+	box-sizing: border-box;
+	width: auto !important;
+	max-width: none !important;
+	margin: 0 !important;
+	padding: clamp(3.5rem, 9vw, 7rem) var(--ly-edge);
+}
+.gb-ly .gb-ly-section.wp-block-group > *,
+.gb-ly .gb-ly-section > .wp-block-group__inner-container > *,
+:is(.gb-ly, .gb-ly *):is(.gb-ly-hero, .gb-ly-visit) > .wp-block-cover__inner-container > * {
+	max-width: none;
+	margin-inline: 0 !important;
+}
+:is(.gb-ly, .gb-ly *):is(.gb-ly-hero, .gb-ly-visit) > .wp-block-cover__inner-container {
+	box-sizing: border-box;
+	width: 100%;
+	max-width: none;
+	padding: 0;
+	container-type: inline-size;
+}
+.gb-ly .gb-ev {
+	margin-block: 0;
+}
+.elementor-section.gb-ly:is(.gb-ly-section, .gb-ly-visit, .gb-ly-hero) {
+	padding: clamp(3.5rem, 9vw, 7rem) calc(var(--ly-pad) - 10px);
+}
+
+/* ── Headings ───────────────────────────────────────────────────────────────── */
+.gb-ly :is(h2.gb-ly-h, .gb-ly-h .elementor-heading-title) {
+	margin: 0 0 clamp(1.5rem, 4vw, 2.75rem);
+	/* A heading keeps its words whole: only a word that doesn't fit on a line of its own is broken
+	   (testaren K1: a word longer than the column must never widen the page). */
+	overflow-wrap: break-word;
+	hyphens: manual;
+	text-wrap: balance;
+}
+:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) :is(h2.gb-ly-h, .gb-ly-h .elementor-heading-title) {
+	font-family: var(--ly-display);
+	font-size: clamp(2rem, 6.4vw, 5.25rem);
+	font-weight: 400;
+	line-height: 1.08;
+	letter-spacing: -0.01em;
+	color: inherit;
+}
+:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) :is(h2.gb-ly-h, .gb-ly-h .elementor-heading-title)::before {
+	content: "";
+	display: block;
+	width: 28px;
+	height: 2px;
+	margin-bottom: 1.1rem;
+	background: var(--acc);
+}
+
+/* ── 1. The big photo ───────────────────────────────────────────────────────── */
+:is(.gb-ly, .gb-ly *).gb-ly-hero:is(.wp-block-cover, .elementor-section) {
+	/* Room for the theme's header above (13 rem in Twenty Twenty-Five): the photo never takes more than
+	   the window minus 15 rem, so the table button stays in the first view. */
+	min-height: max(440px, min(76svh, 100svh - 15rem, 900px));
+	align-items: flex-end;
+	justify-content: flex-start;
+	padding-block: clamp(2rem, 6vh, 4.5rem) var(--ly-hb);
+}
+.elementor-section.gb-ly-hero > .elementor-container {
+	align-items: flex-end;
+}
+/* Text on a photo takes the photo's text colour, whatever the theme says about covers, headings and
+   links (Astra sets the cover's text with six classes; [class] lifts these rules above it). */
+:is(.gb-ly, .gb-ly *):is(.gb-ly-hero, .gb-ly-visit)[class][class][class][class] > .wp-block-cover__inner-container {
+	color: #fff;
+}
+:is(.gb-ly, .gb-ly *):is(.gb-ly-hero, .gb-ly-visit)[class][class] :is(h1, h2, h3, h4, p, th, td, a:not(.gb-ev-btn)) {
+	color: inherit;
+}
+.gb-ly :is(.gb-ly-kicker, .gb-ly-title, .gb-ly-lede)[class][class] {
+	max-width: min(720px, 100%);
+}
+.gb-ly :is(p.gb-ly-kicker, .gb-ly-kicker p) {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 0;
+	font-size: max(13px, 0.8125rem);
+	font-weight: 600;
+	line-height: 1.3;
+	letter-spacing: 0.2em;
+	text-transform: uppercase;
+}
+.gb-ly :is(p.gb-ly-kicker, .gb-ly-kicker p) {
+	/* A long name wraps between its words, and a single word longer than the line is broken. */
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+.gb-ly :is(p.gb-ly-kicker, .gb-ly-kicker p)::before {
+	content: "";
+	flex: none;
+	width: 28px;
+	height: 1px;
+	background: currentColor;
+}
+.gb-ly :is(:is(h1, h2).gb-ly-title, .gb-ly-title .elementor-heading-title) {
+	margin: 0.3em 0 0.28em;
+	font-size: clamp(2.125rem, 7cqi, 4.5rem);
+	line-height: 1.08;
+	overflow-wrap: break-word;
+	hyphens: manual;
+	text-wrap: balance;
+}
+:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) :is(:is(h1, h2).gb-ly-title, .gb-ly-title .elementor-heading-title) {
+	font-family: var(--ly-display);
+	font-size: clamp(2.125rem, 12cqi, 8rem);
+	font-weight: 400;
+	line-height: 1.04;
+	letter-spacing: -0.02em;
+}
+.gb-ly--goboblo .gb-ly-title .elementor-heading-title {
+	font-size: clamp(2.125rem, 11vw, 8rem);
+}
+.gb-ly :is(p.gb-ly-lede, .gb-ly-lede p) {
+	max-width: 34ch;
+	margin: 0 0 1.75rem;
+	font-size: clamp(1.125rem, 2.2vw, 1.5rem);
+	line-height: 1.45;
+}
+
+/* "Goboblo colors": the tone and the veil over the photos. Under the text the veil is never thinner
+   than --sloja (72 %: the text holds AA on a white photo, Goboblo_Palette::VEIL). On a phone the
+   photo has a thin veil (30 %) so the room and its screens show, and a dark plate follows the text
+   block (64 % on top of the 30 % = 75 %, more further down). From 1000 px the text keeps to the
+   left 64 % and the photo opens to the right. */
+:is(.is-style-gb-ly-goboblo *, .gb-ly--goboblo).gb-ly-hero > :is(.wp-block-cover__inner-container, .elementor-container)::before {
+	content: "";
+	position: absolute;
+	z-index: -1;
+	inset: -5rem calc(-1 * var(--ly-pad)) calc(-1 * var(--ly-hb));
+	background: linear-gradient(0deg, var(--natt) 0, color-mix(in srgb, var(--natt) 92%, transparent) var(--ly-hb), color-mix(in srgb, var(--natt) 64%, transparent) calc(100% - 5rem), transparent 100%);
+	pointer-events: none;
+}
+.gb-ly--goboblo.gb-ly-hero > .elementor-container {
+	isolation: isolate;
+}
+.gb-ly--goboblo.gb-ly-hero > .elementor-container::before {
+	inset-inline: calc(10px - var(--ly-pad));
+}
+/* Our own default photos: the part with the screen (the owner's own photo keeps its own focus). */
+.gb-ly .gb-ly-hero > img.wp-block-cover__image-background[src*="/assets/lyktan/us-soffa"] {
+	object-position: 15% 35%;
+}
+.gb-ly .gb-ly-hero > img.wp-block-cover__image-background[src*="/assets/lyktan/fotboll-soffa"] {
+	object-position: 75% 35%;
+}
+:is(.is-style-gb-ly-goboblo *, .gb-ly--goboblo):is(.gb-ly-hero, .gb-ly-visit) > .wp-block-cover__background,
+.gb-ly--goboblo:is(.gb-ly-hero, .gb-ly-visit) > .elementor-background-overlay {
+	--p: color-mix(in srgb, var(--natt) var(--sloja, 72%), transparent);
+	--v: color-mix(in srgb, var(--natt) 30%, transparent);
+	--t: color-mix(in srgb, var(--ton) calc(var(--ton-stark, 0.34) * 100%), transparent);
+	background: linear-gradient(0deg, var(--natt) 0, color-mix(in srgb, var(--natt) 40%, transparent) 30%, transparent 55%), linear-gradient(var(--v), var(--v)), linear-gradient(var(--t), var(--t)) !important;
+	opacity: 1 !important;
+}
+:is(.is-style-gb-ly-goboblo *, .gb-ly--goboblo):is(.gb-ly-hero, .gb-ly-visit)[class][class][class][class] > .wp-block-cover__inner-container,
+.gb-ly--goboblo:is(.gb-ly-hero, .gb-ly-visit) {
+	color: var(--ink);
+}
+:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) :is(h1, h2, h3, h4, a:not(.gb-ev-btn)),
+.gb-ly--goboblo :is(.elementor-widget-heading .elementor-heading-title, .elementor-widget-text-editor) {
+	color: inherit;
+}
+:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo)[class][class][class][class] :is(p.gb-ly-kicker, .gb-ly-kicker p) {
+	color: var(--acc);
+}
+@media (min-width: 1000px) {
+	:is(.gb-ly, .gb-ly *).gb-ly-hero:is(.wp-block-cover, .elementor-section) {
+		min-height: max(520px, min(82svh, 100svh - 15rem, 960px));
+	}
+}
+@container gb-ly (min-width: 1000px) {
+	.gb-ly :is(.gb-ly-kicker, .gb-ly-title, .gb-ly-lede)[class][class] {
+		max-width: min(720px, 58cqi);
+	}
+	/* The heading is sized on its own column (lesson 1385 c), not on the photo: a word of 14 letters
+	   ("Söndagsfotboll") stays on one line. */
+	:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) :is(:is(h1, h2).gb-ly-title, .gb-ly-title .elementor-heading-title)[class] {
+		font-size: clamp(2.75rem, calc(min(720px, 58cqi) * 0.165), 8rem);
+	}
+	:is(.is-style-gb-ly-goboblo *, .gb-ly--goboblo).gb-ly-hero > .wp-block-cover__background,
+	.gb-ly--goboblo.gb-ly-hero > .elementor-background-overlay {
+		--o: color-mix(in srgb, var(--natt) 20%, transparent);
+		background: linear-gradient(0deg, var(--natt) 0, color-mix(in srgb, var(--natt) 40%, transparent) 26%, transparent 50%), linear-gradient(90deg, color-mix(in srgb, var(--natt) 82%, transparent) 0, var(--p) 40%, var(--p) 66%, var(--o) 88%, var(--o) 100%), linear-gradient(var(--t), var(--t)) !important;
+	}
+}
+
+@media (max-height: 500px) and (orientation: landscape) {
+	:is(.gb-ly, .gb-ly *).gb-ly-hero:is(.wp-block-cover, .elementor-section) {
+		min-height: 0;
+		padding-block: 1.25rem 1rem;
+	}
+	.gb-ly :is(:is(h1, h2).gb-ly-title, .gb-ly-title .elementor-heading-title)[class] {
+		font-size: clamp(2.25rem, 13vh, 4rem);
+	}
+	.gb-ly :is(p.gb-ly-lede, .gb-ly-lede p) {
+		max-width: 46ch;
+		margin-bottom: 1rem;
+		font-size: 1.0625rem;
+	}
+}
+
+@container gb-ly (min-width: 1000px) {
+	:is(.is-style-gb-ly-goboblo *, .gb-ly--goboblo).gb-ly-hero > :is(.wp-block-cover__inner-container, .elementor-container)::before {
+		content: none;
+	}
+}
+
+/* The next match as a glass card in the photo (the demo), from 1000 px, where the browser knows
+   :has() and the section holds only that box. Otherwise it is the section under the photo. */
+:is(.is-style-gb-ly-goboblo *, .gb-ly--goboblo).gb-ly-next .gb-ev {
+	padding: clamp(1rem, 4cqi, 1.4rem);
+	border: 1px solid var(--rule2);
+	border-radius: 24px;
+	background: var(--kort);
+}
+:is(.is-style-gb-ly-goboblo *, .gb-ly--goboblo).gb-ly-next :is(.gb-match--next, .gb-match--featured) {
+	padding: 0;
+	border: 0;
+	background: none;
+}
+@container gb-ly (min-width: 1000px) {
+	:is(.wp-block-group.gb-ly.is-style-gb-ly-goboblo, .wp-block-group.gb-ly.is-style-gb-ly-goboblo > .wp-block-group__inner-container) > .gb-ly-hero:has(+ .gb-ly-next > .gb-ev--next-match:only-child, + .gb-ly-next > .wp-block-group__inner-container:only-child > .gb-ev--next-match:only-child) :is(.gb-ly-kicker, .gb-ly-title, .gb-ly-lede) {
+		max-width: min(720px, 58cqi, calc(100% - 400px - 2.5rem));
+	}
+	:is(.wp-block-group.gb-ly.is-style-gb-ly-goboblo, .wp-block-group.gb-ly.is-style-gb-ly-goboblo > .wp-block-group__inner-container) > .gb-ly-hero:has(+ .gb-ly-next > .gb-ev--next-match:only-child, + .gb-ly-next > .wp-block-group__inner-container:only-child > .gb-ev--next-match:only-child) :is(h1, h2).gb-ly-title[class][class] {
+		font-size: clamp(2.75rem, calc(min(720px, 58cqi, 100cqi - 400px - 2.5rem) * 0.165), 8rem);
+	}
+	:is(.wp-block-group.gb-ly.is-style-gb-ly-goboblo, .wp-block-group.gb-ly.is-style-gb-ly-goboblo > .wp-block-group__inner-container) > .gb-ly-hero + .gb-ly-next:has(> .gb-ev--next-match:only-child, > .wp-block-group__inner-container:only-child > .gb-ev--next-match:only-child) {
+		position: relative;
+		z-index: 2;
+		height: 0;
+		padding-block: 0;
+		background: none;
+	}
+	:is(.wp-block-group.gb-ly.is-style-gb-ly-goboblo, .wp-block-group.gb-ly.is-style-gb-ly-goboblo > .wp-block-group__inner-container) > .gb-ly-hero + .gb-ly-next > .gb-ev--next-match:only-child,
+	:is(.wp-block-group.gb-ly.is-style-gb-ly-goboblo, .wp-block-group.gb-ly.is-style-gb-ly-goboblo > .wp-block-group__inner-container) > .gb-ly-hero + .gb-ly-next > .wp-block-group__inner-container:only-child > .gb-ev--next-match:only-child {
+		position: absolute;
+		right: var(--ly-edge);
+		bottom: var(--ly-hb);
+		box-sizing: border-box;
+		width: 400px;
+		--gb-muted: var(--ink);
+		background: color-mix(in srgb, var(--bg) 84%, transparent);
+		-webkit-backdrop-filter: blur(18px) saturate(1.3);
+		backdrop-filter: blur(18px) saturate(1.3);
+	}
+}
+
+/* ── The boxes in "Goboblo colors": the section's palette ───────────────────── */
+:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) .gb-ev {
+	--gb-accent: var(--btn) !important;
+	--gb-accent-ink: var(--btn-ink) !important;
+	--gb-line: var(--rule);
+	--gb-muted: var(--mut);
+	--gb-surface: var(--kort);
+	--gb-ok: var(--ok);
+	--gb-few: var(--fa);
+	--gb-no: var(--full);
+}
+:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) .gb-ev .gb-match__status {
+	--gb-ok: var(--ok);
+	--gb-few: var(--fa);
+	--gb-no: var(--full);
+}
+:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) .gb-ev :is(.gb-match__teams, .gb-ev-name, .gb-menu__title, .gb-cal__name),
+/* Inside Elementor the kit's heading font reaches the boxes (goboblo-elementor.css); here Lyktan's wins. */
+.gb-ly--goboblo[class] [class*=elementor-widget-goboblo-] .gb-ev:not(.gb-ev--goboblo):not(.gb-ly-x) :is(.gb-match__teams, .gb-ev-name, .gb-menu__title, .gb-cal__name) {
+	font-family: var(--ly-display);
+	font-weight: 400;
+	letter-spacing: 0;
+}
+:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) .gb-ev .gb-ev-name {
+	font-size: max(22px, 1.5rem);
+	line-height: 1.18;
+}
+:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) .gb-ev .gb-match__time {
+	font-weight: 500;
+	font-variant-numeric: tabular-nums;
+}
+:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) .gb-ev .gb-ev-card {
+	border-color: var(--rule);
+	border-radius: var(--ly-r);
+	background: var(--kort);
+}
+:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) .gb-ev .gb-cal__name {
+	font-size: max(22px, 1.5rem);
+	line-height: 1.18;
+}
+:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) .gb-ev :is(.gb-cal__row, .gb-cal__empty) {
+	border-color: var(--rule);
+	border-radius: var(--ly-r);
+	background: var(--kort);
+}
+/* The buttons: Lyktan's pill. */
+:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) .gb-ev .gb-ev-btn {
+	border-radius: 99px;
+}
+:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) .gb-ev--accent .gb-ev-btn:not(.gb-ev-btn--ghost):hover {
+	background: var(--btn-hov);
+	border-color: var(--btn-hov);
+	filter: none;
+}
+/* The button keeps its 52 px in themes where a link is a content-box (Twenty Twenty-Five: 76 px). */
+.gb-ly .gb-ev .gb-book__btn {
+	box-sizing: border-box;
+}
+:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) .gb-book__btn > span::after {
+	content: "→" / "";
+	margin-left: 0.6em;
+}
+
+/* What's on: a toned plate behind the photo or the poster (the venue's accent towards the ground, as
+   the poster's own gradient), so a photo that is slow or doesn't answer never leaves an empty box.
+   The pattern shows three events: three columns from 1000 px, and one or two cards keep their width. */
+.gb-ly .gb-ev .gb-ev-media {
+	background: linear-gradient(135deg, color-mix(in srgb, var(--gb-accent, currentColor) 38%, transparent), color-mix(in srgb, currentColor 7%, transparent) 70%);
+}
+@container gb-ly (min-width: 1000px) {
+	.gb-ly .gb-ev-grid {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+
+/* The band of leagues: the display face, and soft edges while it moves. */
+.gb-ly .gb-match-leagues.is-moving {
+	-webkit-mask-image: linear-gradient(90deg, #0000, #000 7%, #000 93%, #0000);
+	mask-image: linear-gradient(90deg, #0000, #000 7%, #000 93%, #0000);
+}
+:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) .gb-ev .gb-match-leagues__track span {
+	font-size: clamp(22px, 3cqi, 30px);
+}
+:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) .gb-match-leagues__track span::after {
+	background: var(--acc);
+}
+
+/* ── 4b. The menu: the photo next to it from 1000 px ────────────────────────── */
+.gb-ly :is(figure.gb-ly-photo, .gb-ly-photo .elementor-widget-container) {
+	margin: 0 0 2rem;
+}
+.gb-ly .gb-ly-photo img {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 4 / 3;
+	border-radius: calc(var(--ly-r) + 6px);
+	object-fit: cover;
+}
+:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) .gb-ev .gb-menu__title {
+	font-size: max(26px, 1.875rem);
+}
+:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) .gb-ev :is(.gb-menu__tag, .gb-menu__jump a) {
+	border-color: var(--rule2);
+}
+:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) .gb-ev .gb-menu__sold {
+	border-color: var(--full);
+	color: var(--full);
+}
+@container gb-ly (min-width: 1000px) {
+	:is(.gb-ly-menu.wp-block-group, .gb-ly-menu > .wp-block-group__inner-container, .gb-ly-menu .elementor-widget-wrap):has(> .gb-ly-photo) {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+		grid-template-rows: auto 1fr;
+		column-gap: clamp(3rem, 6vw, 5.5rem);
+		align-items: start;
+		align-content: start;
+	}
+	:is(.gb-ly-menu.wp-block-group, .gb-ly-menu > .wp-block-group__inner-container, .gb-ly-menu .elementor-widget-wrap):has(> .gb-ly-photo) > * {
+		grid-column: 2;
+	}
+	:is(.gb-ly-menu.wp-block-group, .gb-ly-menu > .wp-block-group__inner-container, .gb-ly-menu .elementor-widget-wrap) > .gb-ly-photo {
+		position: sticky;
+		top: calc(var(--wp-admin--admin-bar--height, 0px) + 2rem);
+		grid-column: 1;
+		grid-row: 1 / span 2;
+		margin: 0;
+	}
+	:is(.gb-ly, .gb-ly *).gb-ly-menu .gb-ly-photo img {
+		aspect-ratio: 4 / 5;
+	}
+	/* Next to the photo the menu is one column: the dishes get the whole line. */
+	:is(.gb-ly, .gb-ly *).gb-ly-menu:has(.gb-ly-photo) .gb-menu {
+		columns: auto;
+	}
+}
+
+/* ── 5. Find us: the glass panel over the photo ─────────────────────────────── */
+:is(.gb-ly, .gb-ly *).gb-ly-visit:is(.wp-block-cover, .elementor-section) {
+	align-items: flex-end;
+	min-height: 0;
+}
+:is(.gb-ly, .gb-ly *):is(.gb-ly-visit > .wp-block-cover__inner-container, .gb-ly-visit .elementor-widget-wrap) {
+	padding: clamp(1.5rem, 4vw, 3rem);
+	border: 1px solid #fff3;
+	border-radius: calc(var(--ly-r) + 8px);
+	background: #000c;
+}
+:is(.is-style-gb-ly-goboblo *, .gb-ly--goboblo *):is(.gb-ly-visit > .wp-block-cover__inner-container, .gb-ly-visit .elementor-widget-wrap) {
+	border-color: var(--rule2);
+	background: color-mix(in srgb, var(--natt) 86%, transparent);
+	-webkit-backdrop-filter: blur(16px);
+	backdrop-filter: blur(16px);
+}
+:is(.is-style-gb-ly-goboblo *, .gb-ly--goboblo).gb-ly-visit :is(h2.gb-ly-h, .gb-ly-h .elementor-heading-title) {
+	font-size: clamp(2.25rem, 5vw, 3.5rem);
+}
+/* The panel carries the text, so the photo may show: a thin veil, darker towards the panel. */
+:is(.is-style-gb-ly-goboblo *, .gb-ly--goboblo).gb-ly-visit > .wp-block-cover__background,
+.gb-ly--goboblo.gb-ly-visit > .elementor-background-overlay {
+	background: linear-gradient(0deg, color-mix(in srgb, var(--natt) 92%, transparent) 8%, color-mix(in srgb, var(--natt) 25%, transparent) 75%), linear-gradient(var(--t), var(--t)) !important;
+}
+:is(.is-style-gb-ly-goboblo *, .gb-ly--goboblo).gb-ly-visit .gb-venue__today {
+	border-color: var(--acc);
+	color: var(--acc);
+}
+@media (min-width: 1000px) {
+	:is(.gb-ly, .gb-ly *).gb-ly-visit:is(.wp-block-cover, .elementor-section) {
+		padding-top: clamp(12rem, 24vw, 22rem);
+	}
+}
+
+/* ── 6. The last section: the button once more, centred ─────────────────────── */
+:is(.gb-ly, .gb-ly *).gb-ly-last {
+	text-align: center;
+}
+:is(.gb-ly, .gb-ly *).gb-ly-last :is(h2.gb-ly-h, .gb-ly-h .elementor-heading-title)::before {
+	margin-inline: auto;
+}
+:is(.gb-ly, .gb-ly *).gb-ly-last .gb-book {
+	text-align: center;
+}
+
+/* ── Motion, only for those who want it ─────────────────────────────────────── */
+@media (prefers-reduced-motion: no-preference) {
+	:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) .gb-ev :is(.gb-ev-card, .gb-ev-btn) {
+		transition: transform 0.25s cubic-bezier(0.2, 0.7, 0.2, 1), border-color 0.25s, background-color 0.25s;
+	}
+	:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) .gb-ev .gb-ev-card:hover {
+		transform: translateY(-2px);
+		border-color: var(--rule2);
+	}
+	:is(.is-style-gb-ly-goboblo, .gb-ly--goboblo) .gb-ev .gb-ev-btn:hover {
+		transform: translateY(-1px);
+	}
+}
+
+/* ── Browsers without color-mix() (before 2023): the plain veil and solid panels ── */
+@supports not (color: color-mix(in srgb, red, blue)) {
+	.gb-ly .gb-ev .gb-ev-media {
+		background: var(--gb-surface);
+	}
+	:is(.is-style-gb-ly-goboblo *, .gb-ly--goboblo):is(.gb-ly-hero, .gb-ly-visit)[class] > .wp-block-cover__background,
+	.gb-ly--goboblo:is(.gb-ly-hero, .gb-ly-visit)[class] > .elementor-background-overlay {
+		background: var(--natt) !important;
+		opacity: 0.72 !important;
+	}
+	:is(.is-style-gb-ly-goboblo *, .gb-ly--goboblo *):is(.gb-ly-visit > .wp-block-cover__inner-container, .gb-ly-visit .elementor-widget-wrap) {
+		background: var(--natt);
+	}
+	:is(.wp-block-group.gb-ly.is-style-gb-ly-goboblo, .wp-block-group.gb-ly.is-style-gb-ly-goboblo > .wp-block-group__inner-container) > .gb-ly-hero + .gb-ly-next > .gb-ev--next-match:only-child,
+	:is(.wp-block-group.gb-ly.is-style-gb-ly-goboblo, .wp-block-group.gb-ly.is-style-gb-ly-goboblo > .wp-block-group__inner-container) > .gb-ly-hero + .gb-ly-next > .wp-block-group__inner-container:only-child > .gb-ev--next-match:only-child {
+		background: var(--bg);
+	}
+}
+
+/* ── In the editors only (the block editor's canvas and Elementor's preview): the reserve heading ──
+   "Welcome" stands right under the big heading, and the guest only ever sees one of them. Here it is
+   a small note with a label (the label's words come from Goboblo_Lyktan::editor_css(), translated),
+   so the owner sees why it is there. Nothing of this reaches the guest's page. */
+:is(.editor-styles-wrapper, .elementor-editor-active) .gb-ly .gb-ly-fallback[class] {
+	box-sizing: border-box;
+	width: fit-content;
+	max-width: min(26rem, 100%) !important;
+	margin: 0 0 1.25rem !important;
+	padding: 0.55rem 0.9rem 0.65rem;
+	border: 1px dashed currentColor;
+	border-radius: 10px;
+}
+:is(.editor-styles-wrapper, .elementor-editor-active) .gb-ly :is(:is(h1, h2).gb-ly-fallback, .gb-ly-fallback .elementor-heading-title)[class] {
+	font-family: inherit !important;
+	font-size: 1.25rem !important;
+	font-weight: 400 !important;
+	line-height: 1.3 !important;
+	letter-spacing: 0 !important;
+}
+:is(.editor-styles-wrapper, .elementor-editor-active) .gb-ly .gb-ly-fallback .elementor-heading-title {
+	margin: 0;
+}
+:is(.editor-styles-wrapper, .elementor-editor-active) .gb-ly .gb-ly-fallback::before {
+	display: block;
+	margin-bottom: 0.3rem;
+	font: 600 13px/1.35 system-ui, -apple-system, "Segoe UI", sans-serif;
+	letter-spacing: 0.02em;
+	text-transform: none;
+}
+
+/* ── In the block editor only: the photo tips (an empty paragraph whose placeholder is the tip) ──
+   A small note with a picture mark and a dashed frame, top right in the photo, so it never reads as
+   the page's own text. Nothing of this reaches the guest's page (the paragraph is taken out). */
+.editor-styles-wrapper .gb-ly p.gb-image-tip[class] {
+	position: relative;
+	box-sizing: border-box;
+	width: fit-content;
+	max-width: min(24rem, 100%) !important;
+	margin: 0 0 1rem auto !important;
+	padding: 0.4rem 0.75rem 0.45rem 2.15rem;
+	border: 1px dashed currentColor;
+	border-radius: 8px;
+	font: 400 13px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif;
+	letter-spacing: 0;
+	text-align: left;
+	text-transform: none;
+}
+.editor-styles-wrapper .gb-ly p.gb-image-tip::before {
+	content: "";
+	position: absolute;
+	left: 0.7rem;
+	top: 0.6rem;
+	box-sizing: border-box;
+	width: 16px;
+	height: 12px;
+	border: 1.5px solid;
+	border-radius: 2px;
+	background: radial-gradient(circle at 4px 3.5px, currentColor 1.5px, transparent 2px);
+}
+.editor-styles-wrapper .gb-ly :is(.gb-ly-hero, .gb-ly-visit) p.gb-image-tip[class] {
+	position: absolute;
+	top: 1rem;
+	right: 1rem;
+	z-index: 3;
+	margin: 0 !important;
+	background: #000b;
+	color: #fff;
+}

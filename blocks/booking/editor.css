@@ -1,0 +1,8 @@
+/* Editor only: clicks on the preview select the block instead of the booking box. */
+.wp-block-goboblo-booking iframe {
+	pointer-events: none;
+}
+
+.goboblo-editor-placeholder .components-placeholder__instructions {
+	max-width: 36em;
+}
